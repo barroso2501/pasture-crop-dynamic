@@ -1,0 +1,37 @@
+{
+  "total_original_pas_tmp_ha": "13647624.566",
+  "original_reentry_ha": "1118466.467",
+  "gap_within_interruption_ha": "0.524",
+  "gap_immediately_before_return_ha": "1.645",
+  "pct_original_reentry_with_at_least_three_years": "80.88029893523844018830114824",
+  "rules": [
+    {
+      "rule": "r0",
+      "total_original_pas_tmp_ha": "13647624.566",
+      "reentry_ha": "1118466.467",
+      "pct_original_pas_tmp": "8.195319717296508169493559910",
+      "pct_original_reentry_retained": "100"
+    },
+    {
+      "rule": "r1",
+      "total_original_pas_tmp_ha": "13647624.566",
+      "reentry_ha": "1079026.213",
+      "pct_original_pas_tmp": "7.906329836242360771869433326",
+      "pct_original_reentry_retained": "96.47372047677134338261747815"
+    },
+    {
+      "rule": "r2",
+      "total_original_pas_tmp_ha": "13647624.566",
+      "reentry_ha": "923045.341",
+      "pct_original_pas_tmp": "6.763413929919795245340572919",
+      "pct_original_reentry_retained": "82.52776173753629396919594908"
+    }
+  ],
+  "population": "Cerrado pixel mask; summed original seven interval conversion areas",
+  "unique_area": false,
+  "canonical_24889_cell_population": false,
+  "physical_rotation_identified": false,
+  "thematic_accuracy_estimated": false,
+  "unchanged_long_gaps_are_design_property": true,
+  "valid_labels_are_published_map_completeness": true
+}

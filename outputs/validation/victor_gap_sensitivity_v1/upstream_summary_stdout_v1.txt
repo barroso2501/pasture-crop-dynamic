@@ -1,0 +1,52 @@
+Total original PAS -> TMP (denominador): 13,647,625 ha
+grupo              faixa          r0 ha   r0 %       r1 ha   r1 %  r1/r0       r2 ha   r2 %  r2/r0 r1 de anterior r2 de anterior
+observada          1ano          47,525   0.35       8,084   0.06   17.0       6,300   0.05   13.3          8,084          6,300
+observada          2anos        166,323   1.22     166,323   1.22  100.0      12,127   0.09    7.3              0         12,127
+observada          3-4anos      296,167   2.17     296,167   2.17  100.0     296,167   2.17  100.0              0              0
+observada          5+anos       608,452   4.46     608,452   4.46  100.0     608,452   4.46  100.0              0              0
+observada          todas      1,118,466   8.20   1,079,026   7.91   96.5     923,045   6.76   82.5          8,084         18,426
+lacuna_no_meio     1ano               0   0.00           0   0.00    nan           0   0.00    nan              0              0
+lacuna_no_meio     2anos              0   0.00           0   0.00    nan           0   0.00    nan              0              0
+lacuna_no_meio     3-4anos            0   0.00           0   0.00    nan           0   0.00    nan              0              0
+lacuna_no_meio     5+anos          0.52   0.00        0.52   0.00  100.0        0.52   0.00  100.0              0              0
+lacuna_no_meio     todas           0.52   0.00        0.52   0.00  100.0        0.52   0.00  100.0              0              0
+lacuna_na_borda    1ano            1.04   0.00         nan    nan    nan         nan    nan    nan            nan            nan
+lacuna_na_borda    2anos           0.09   0.00         nan    nan    nan         nan    nan    nan            nan            nan
+lacuna_na_borda    3-4anos         0.35   0.00         nan    nan    nan         nan    nan    nan            nan            nan
+lacuna_na_borda    5+anos          0.17   0.00         nan    nan    nan         nan    nan    nan            nan            nan
+lacuna_na_borda    todas           1.65   0.00         nan    nan    nan         nan    nan    nan            nan            nan
+reentrada (motor)  1ano          47,525   0.35       8,084   0.06   17.0       6,300   0.05   13.3          8,084          6,300
+reentrada (motor)  2anos        166,323   1.22     166,323   1.22  100.0      12,127   0.09    7.3              0         12,127
+reentrada (motor)  3-4anos      296,167   2.17     296,167   2.17  100.0     296,167   2.17  100.0              0              0
+reentrada (motor)  5+anos       608,452   4.46     608,452   4.46  100.0     608,452   4.46  100.0              0              0
+reentrada (motor)  todas      1,118,466   8.20   1,079,026   7.91   96.5     923,045   6.76   82.5          8,084         18,426
+
+lacuna_na_borda: o motor já não conta como reentrada (r0 = área; r1 e r2 não se aplicam).
+Divisão da lacuna na borda: só lacuna no intervalo x lacuna e classe válida:
+  1ano             1.04            0
+  2anos            0.09            0
+  3-4anos          0.35            0
+  5+anos           0.09         0.09
+
+Composição do total original em r0:
+  inicial             7,480,333 ha  54.81%
+  primeira            5,048,732 ha  36.99%
+  reentrada           1,118,466 ha   8.20%
+  incerto                    60 ha   0.00%
+  nao_resolvido              33 ha   0.00%
+  (não resolvido sem pasto antes: 32 ha)
+
+Destino da reentrada original em cada regra (ha):
+  r1 {'reentrada': 1070942, 'reentrada_anterior': 8084, 'primeira': 18795, 'incerto': 1, 'inicial': 20644, 'nao_resolvido': 0}
+  r2 {'reentrada': 904619, 'reentrada_anterior': 18426, 'primeira': 79763, 'incerto': 2, 'inicial': 115655, 'nao_resolvido': 1}
+
+Somas conferidas: composição = total; reentrada da tabela = composição; não resolvido fecha.
+
+Por quinquênio (% do PAS -> TMP do próprio quinquênio):
+  1985-1990   0.00   0.00   0.00   retém   nan   nan
+  1990-1995   0.67   0.51   0.16   retém  76.1  23.7
+  1995-2000   4.47   4.18   3.28   retém  93.6  73.4
+  2000-2005   6.94   6.67   5.65   retém  96.1  81.3
+  2005-2010  11.23  10.83   9.26   retém  96.4  82.4
+  2010-2015  11.52  11.17   9.61   retém  97.0  83.4
+  2015-2020  14.19  13.81  12.19   retém  97.3  85.9

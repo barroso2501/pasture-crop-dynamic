@@ -1,0 +1,26 @@
+{
+  "status": "PASS_FOR_ATTRIBUTED_SUPPLEMENTARY_INCORPORATION",
+  "date": "2026-12-02",
+  "upstream_commit": "a296f696536cb14525262178a26ebc77f2be9fe3",
+  "raw_rows": 1081,
+  "intervals": 7,
+  "source_files_authenticated": 15,
+  "prior_files_preserved": 111,
+  "matrix_version": "v4.4",
+  "events_version": "v6",
+  "matrix_or_events_changed": false,
+  "original_summaries_reproduced": 3,
+  "max_partition_residual_ha": "0.001",
+  "max_previous_table_difference_ha": "0.002",
+  "new_native_or_raster_run": false,
+  "thematic_accuracy_validated": false,
+  "summary_output_sha256": {
+    "outputs/summary/victor_gap_sensitivity_v1/claims_v1.json": "6eb120519bd6e103c3c8b419f9bb8c021c1ff0a7bd81e5100f1ccd98abcd1a32",
+    "outputs/summary/victor_gap_sensitivity_v1/gap_groups_v1.csv": "0887323678025a3e7cf950a818f50dc95cda262dc37a4e249ecba17e7e75471c",
+    "outputs/summary/victor_gap_sensitivity_v1/interval_rules_v1.csv": "13a215247e05478b0fa37eed49f260c6c675a3f883839ed4c900e395850d5edd",
+    "outputs/summary/victor_gap_sensitivity_v1/original_duration_groups_v1.csv": "40e274080b1ca50ed801e840debe8d499cadfc06e5af81115a0c6cf13bdf1a1c",
+    "outputs/summary/victor_gap_sensitivity_v1/original_reentry_destinations_v1.csv": "96d521f8cbdcd3f33ccd93beb86ac2266bef88245ebba278d7891ed1a80823e7",
+    "outputs/summary/victor_gap_sensitivity_v1/pooled_rules_v1.csv": "732cca5874e3f9c95ef525fcd156894e391de2228ab0d59055629f57101d2363"
+  },
+  "limitation": "The contributor supplied aggregate outputs and code; original tiles, raster completeness and native run logs were not independently authenticated."
+}

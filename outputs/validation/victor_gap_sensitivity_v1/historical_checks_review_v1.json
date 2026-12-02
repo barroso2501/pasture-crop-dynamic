@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-02",
+  "canonical_rq2_v4_4": {
+    "command": "python analysis/20i_validate_rq2_entry_reentry_v4_4.py",
+    "exit_code": 0,
+    "status": "PASS",
+    "native_cell_interval_records_independently_reaggregated": 199112,
+    "native_actual_error_counter_values_zero": 448002
+  },
+  "integrated_draft_v1": {
+    "command": "python analysis/21b_validate_integrated_manuscript_v1.py",
+    "exit_code": 0,
+    "status": "PASS_FOR_INTEGRATED_DRAFT"
+  },
+  "freeze_original_sha256": "51a6918670e24acfe6aac8b391571deaa9bca2d6854dff7b106b9985368b469a",
+  "remote_publication_performed": false
+}

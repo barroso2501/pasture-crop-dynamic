@@ -1,0 +1,7 @@
+# Integrated manuscript v2 — attributed Cerrado sensitivity
+
+**2 December 2026.** Read the [complete English manuscript](pasture_crop_dynamics_integrated_draft_v2.md). Canonical authority remains matrix v4.4 / events-v6 with 35 findings. This is a version of the manuscript, not a new edition of that matrix.
+
+New content comprises Methods 2.7, Results 3.8, a bounded addition to Discussion 4.2, contributor attribution and [Supplement S6](../supplementary/victor_gap_sensitivity_v1/README.md). Internal `[SUP:VGS...]` markers refer to a separate [supplementary claim register](../../config/victor_gap_sensitivity_v1/supplementary_claim_register_v1.csv); they are not canonical P9A findings or bibliographic citations. Figure/table numbering is provisional.
+
+The [first integrated draft](../integrated_v1/pasture_crop_dynamics_integrated_draft_v1.md), its [display plan](../integrated_v1/figure_table_plan_v1.md), [Table 1](../integrated_v1/table01_estimands_and_populations_v1.md), [Table 2](../integrated_v1/table02_key_results_v1.md) and [review notes](../integrated_v1/review_notes_and_next_actions_PT_v1.md) remain unchanged. F1/F4 assembly and expanded bibliography are still pending. The new English [Figure S6](../../figures/victor_gap_sensitivity_v1/fig_s6_victor_gap_sensitivity_v1_caption.md) is complete for draft review. The companion data paper, public-release governance and DOI remain separate workstreams.

@@ -1,0 +1,14 @@
+{
+  "new_analysis_or_fit": false,
+  "source_population": "Cerrado pixel mask, not canonical cells",
+  "source_sha256": {
+    "outputs/summary/victor_gap_sensitivity_v1/pooled_rules_v1.csv": "732cca5874e3f9c95ef525fcd156894e391de2228ab0d59055629f57101d2363",
+    "outputs/summary/victor_gap_sensitivity_v1/original_duration_groups_v1.csv": "40e274080b1ca50ed801e840debe8d499cadfc06e5af81115a0c6cf13bdf1a1c",
+    "outputs/summary/victor_gap_sensitivity_v1/interval_rules_v1.csv": "13a215247e05478b0fa37eed49f260c6c675a3f883839ed4c900e395850d5edd"
+  },
+  "output_sha256": {
+    "figures/victor_gap_sensitivity_v1/fig_s6_victor_gap_sensitivity_v1.png": "309f2b368594be093bf11ca92de863f293f190024031fb8b0b7dc792b663ebc0",
+    "figures/victor_gap_sensitivity_v1/fig_s6_victor_gap_sensitivity_v1.svg": "69aff6b95130fdff8ac2882e1a06ff2f5c47c70a5ff1d93a24e4902622405f79",
+    "figures/victor_gap_sensitivity_v1/fig_s6_victor_gap_sensitivity_v1.pdf": "e1ac59e68ee86265e40b18ce663be2ae813487997f2f846748086360d2140347"
+  }
+}

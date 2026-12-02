@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-02",
+  "contributor": "Victor (GitHub: VictorGit10)",
+  "upstream_repository": "https://github.com/VictorGit10/testes-pasture-crop-dynamic",
+  "upstream_commit": "a296f696536cb14525262178a26ebc77f2be9fe3",
+  "source_page": "https://victorgit10.github.io/testes-pasture-crop-dynamic/lacunas.html",
+  "upstream_license_file_present": false,
+  "upstream_files": [
+    {
+      "upstream_path": "README.md",
+      "local_path": "provenance/victor_gap_sensitivity_v1/upstream/README.md",
+      "bytes": 5936,
+      "sha256": "c4252727bcc43063b4a35ddbb38d264304fa820a21c483f353924cbbd8f654f9",
+      "git_blob": "ceee70c8df7a19cf5c57981c4d3ac372b2a5c94d"
+    },
+    {
+      "upstream_path": "codigo/exporta_cerrado.py",
+      "local_path": "provenance/victor_gap_sensitivity_v1/upstream/codigo/exporta_cerrado.py",
+      "bytes": 4555,
+      "sha256": "750875b4c63675382d2e2a8310298be9bb7e68b1528b785de7f2bc2da91feba9",
+      "git_blob": "e302cda416dc5e08da70ebec5c1eb0989139eb54"
+    },
+    {
+      "upstream_path": "codigo/testes_goias_c11.py",
+      "local_path": "provenance/victor_gap_sensitivity_v1/upstream/codigo/testes_goias_c11.py",
+      "bytes": 11503,
+      "sha256": "7ff0e9121ef242d6627ac5e340b3327b62dd7c7380e4d2524f87929a33ddeedf",
+      "git_blob": "b85454bd51dcb22e031a145be2f8e471886c46ec"
+    },
+    {
+      "upstream_path": "codigo/testes_cerrado.py",
+      "local_path": "provenance/victor_gap_sensitivity_v1/upstream/codigo/testes_cerrado.py",
+      "bytes": 4624,
+      "sha256": "ee437ab9d0f008144c85bd5b7e3039bb356ebb73c522f740a14f127db3a49cd6",
+      "git_blob": "c869cac73df8e3eb5315c7a19da4764b62cbfabc"
+    },
+    {
+      "upstream_path": "codigo/test_motor.py",
+      "local_path": "provenance/victor_gap_sensitivity_v1/upstream/codigo/test_motor.py",
+      "bytes": 1791,
+      "sha256": "d103a8da608d860b1ed3db8866d7ea08cb5b31010bdec595a2b9f9ebb540af75",
+      "git_blob": "d485a1e343244528dbeec2f4440ccdcf205ed2a2"
+    },
+    {
+      "upstream_path": "codigo/teste_lacunas.py",
+      "local_path": "provenance/victor_gap_sensitivity_v1/upstream/codigo/teste_lacunas.py",
+      "bytes": 13028,
+      "sha256": "68c45d1472b3b673252df0b7f341d10285b996de09bf474ba944a4180b415875",
+      "git_blob": "402255f03ccc90029fba259e3817c2717c2c578d"
+    },
+    {
+      "upstream_path": "codigo/resumo_lacunas.py",
+      "local_path": "provenance/victor_gap_sensitivity_v1/upstream/codigo/resumo_lacunas.py",
+      "bytes": 8537,
+      "sha256": "75691564ba309d981f039aad853fa50e8259937c61ccb2b3157e223322166a9f",
+      "git_blob": "c1cf9b87b91b4590775fdd1b157d8f61ed21c758"
+    },
+    {
+      "upstream_path": "codigo/figura_lacunas.py",
+      "local_path": "provenance/victor_gap_sensitivity_v1/upstream/codigo/figura_lacunas.py",
+      "bytes": 3837,
+      "sha256": "34ac98cf96fbc6cf3302473fde3e531442801b927335d1e0aba36e9f4e3d4305",
+      "git_blob": "011d279330db35b93e9c12c448d73fa1a165d427"
+    },
+    {
+      "upstream_path": "docs/lacunas.html",
+      "local_path": "provenance/victor_gap_sensitivity_v1/upstream/docs/lacunas.html",
+      "bytes": 24139,
+      "sha256": "dfb3a1f54e91841a554bf438df3ff98e193822b8463cf4762ea12afd1dbd4be1",
+      "git_blob": "5a52e41fd46821c1ec776151e239843ac5a26886"
+    },
+    {
+      "upstream_path": "resultados/cerrado_acumulados.csv",
+      "local_path": "provenance/victor_gap_sensitivity_v1/upstream/resultados/cerrado_acumulados.csv",
+      "bytes": 757266,
+      "sha256": "f7a577fcef30defe2a41788c504b7d74748bb9c83fe228c544554b231ba3bd35",
+      "git_blob": "97f2ef771fb3f0075289c01b331455c355eb31df"
+    },
+    {
+      "upstream_path": "resultados/cerrado_lacunas.csv",
+      "local_path": "provenance/victor_gap_sensitivity_v1/upstream/resultados/cerrado_lacunas.csv",
+      "bytes": 50093,
+      "sha256": "4c8994023fcc5e78894267797e5955551aaa5bcb8cb60cdd274c0b2b5ae557e9",
+      "git_blob": "a32cc2dfd5c517152e7b48ae4df1e2070c614eb0"
+    },
+    {
+      "upstream_path": "resultados/resumo_lacunas.csv",
+      "local_path": "provenance/victor_gap_sensitivity_v1/upstream/resultados/resumo_lacunas.csv",
+      "bytes": 1917,
+      "sha256": "3a3ef8f82dbb7e36f868f39fdfd69b6a718adf9e4b4194933a686fa986f44367",
+      "git_blob": "bb931f8c087bc5f97200b5afe0a6547e981c4ed1"
+    },
+    {
+      "upstream_path": "resultados/resumo_lacunas_composicao.csv",
+      "local_path": "provenance/victor_gap_sensitivity_v1/upstream/resultados/resumo_lacunas_composicao.csv",
+      "bytes": 177,
+      "sha256": "88ead2f2740492dfc9aa9ca843a23bd5774b92a7bfe1e8d858d4e39e2ed825ba",
+      "git_blob": "3595afe8a7000a211a2a8f5ba240df8b3fdbbe92"
+    },
+    {
+      "upstream_path": "resultados/resumo_lacunas_quinquenios.csv",
+      "local_path": "provenance/victor_gap_sensitivity_v1/upstream/resultados/resumo_lacunas_quinquenios.csv",
+      "bytes": 593,
+      "sha256": "5f32deebf8bfcad94566b89078d51276fc4dc6512017912f83e7fd1dacbe4775",
+      "git_blob": "1c289fec655126002e4eb7a41a949d0b56f38e8e"
+    },
+    {
+      "upstream_path": "resultados/figura_lacunas.png",
+      "local_path": "provenance/victor_gap_sensitivity_v1/upstream/resultados/figura_lacunas.png",
+      "bytes": 154800,
+      "sha256": "f1be6a1f2ef22a79f50cd90362c21232147275391522fc08a3e814d13fb4b76b",
+      "git_blob": "f70fc48152ca20fa487ad868ab2678c24bd56aca"
+    }
+  ],
+  "main_repository_baseline_commit": "7a59745c49400da40ada489676f00ed8f31d39b1",
+  "population": "Cerrado IBGE/geobr 2019 pixel mask; seven original PAS(t0)->TMP(t0+5) cohorts ending by 2020",
+  "annual_coverage_asset": "projects/mapbiomas-public/assets/brazil/lulc/collection11/mapbiomas_brazil_collection11_coverage_v3",
+  "raw_rasters_available_in_this_package": false,
+  "native_raster_run_reproduced": false,
+  "assurance": "Summary arithmetic, source authentication and supplied synthetic logic; no new thematic accuracy assessment."
+}

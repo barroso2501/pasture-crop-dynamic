@@ -1,0 +1,22 @@
+{
+  "status": "PASS_FOR_VERSIONED_SUPPLEMENT_AND_DRAFT",
+  "date": "2026-12-02",
+  "baseline_commit": "7a59745c49400da40ada489676f00ed8f31d39b1",
+  "upstream_commit": "a296f696536cb14525262178a26ebc77f2be9fe3",
+  "protected_prior_files": 111,
+  "incorporation_files_pinned": 49,
+  "original_source_files": 15,
+  "supplied_synthetic_cases": 13,
+  "numerical_raw_rows": 1081,
+  "derived_summary_tables": 5,
+  "english_figure_formats": 3,
+  "supplementary_claims": 7,
+  "canonical_matrix_version": "v4.4",
+  "canonical_events_version": "v6",
+  "canonical_matrix_or_events_changed": false,
+  "canonical_draft_paragraphs_retained": true,
+  "local_links_checked": 49,
+  "new_native_raster_run": false,
+  "public_release_or_doi_ready": false,
+  "scope": "Attributed external Cerrado summary/logic verification and manuscript incorporation, not thematic accuracy or exhaustive alternation."
+}

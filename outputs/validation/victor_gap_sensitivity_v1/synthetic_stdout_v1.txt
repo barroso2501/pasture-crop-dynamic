@@ -1,0 +1,31 @@
+ok   observada 2 anos r0 observada 2anos reentrada
+ok   observada 2 anos r1 observada 2anos reentrada
+ok   observada 2 anos r2 observada 2anos inicial
+ok   observada 1 ano depois de 1 ano de pasto r0 observada 1ano reentrada
+ok   observada 1 ano depois de 1 ano de pasto r1 observada 1ano primeira
+ok   observada 1 ano depois de 1 ano de pasto r2 observada 1ano primeira
+ok   observada 5 anos r0 observada 5+anos reentrada
+ok   observada 5 anos r1 observada 5+anos reentrada
+ok   observada 5 anos r2 observada 5+anos reentrada
+ok   lacuna no meio r0 lacuna 3-4anos reentrada
+ok   lacuna no meio r1 lacuna 3-4anos reentrada
+ok   lacuna no meio r2 lacuna 3-4anos reentrada
+ok   lacuna no meio, 2 anos r0 lacuna 2anos reentrada
+ok   lacuna no meio, 2 anos r1 lacuna 2anos reentrada
+ok   lacuna no meio, 2 anos r2 lacuna 2anos reentrada
+ok   1 ano junta com reentrada anterior r0 observada 1ano reentrada
+ok   1 ano junta com reentrada anterior r1 observada 1ano reentrada_anterior
+ok   1 ano junta com reentrada anterior r2 observada 1ano reentrada_anterior
+ok   idem, a anterior com lacuna r0 observada 1ano reentrada
+ok   idem, a anterior com lacuna r1 observada 1ano reentrada_anterior
+ok   idem, a anterior com lacuna r2 observada 1ano reentrada_anterior
+ok   1 ano junta com episódio não resolvido r0 observada 1ano reentrada
+ok   1 ano junta com episódio não resolvido r1 observada 1ano nao_resolvido
+ok   1 ano junta com episódio não resolvido r2 observada 1ano nao_resolvido
+ok   1 ano junta com episódio incerto r0 observada 1ano reentrada
+ok   1 ano junta com episódio incerto r1 observada 1ano incerto
+ok   1 ano junta com episódio incerto r2 observada 1ano incerto
+ok   lacuna logo antes, com pasto antes -> não resolvido ('3-4anos', 'lacuna_e_classe_valida')
+ok   só lacuna entre dois pastos -> não resolvido ('1ano', 'so_lacuna')
+ok   só lacuna, 2 anos -> não resolvido ('2anos', 'so_lacuna')
+ok   lacuna logo antes, sem pasto antes -> não resolvido ('', '')

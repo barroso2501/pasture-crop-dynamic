@@ -1,0 +1,4 @@
+group,area_ha,counted_as_reentry
+valid_class_each_year,1118465.943,yes
+gap_within_interruption,0.524,yes
+gap_immediately_before_return,1.645,no_unresolved_current_spell
