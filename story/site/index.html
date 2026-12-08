@@ -8,13 +8,16 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE: sóbria, de mesa de gráficos de jornal; números poucos e rastreáveis
+/* Fluxos coloridos pela classe de DESTINO: nativa→pastagem em amarelo/ocre (pastagem), pastagem→lavoura em rosa; no mapa, escalas opacas.
+   VOICE: sóbria, de mesa de gráficos de jornal; números poucos e rastreáveis
    IDEA: uma legenda de mapa de uso do solo que ganha vida — cada quadrado é um hectare
    PICTURE: grade de 100 hectares da pastagem de 1985, que muda de cor com o ano
    COLOUR and TYPE: cores de legenda (pastagem amarela, lavoura rosa, nativa verde) sobre branco; Libre Franklin + Source Sans 3
    LAYOUT: bandas de largura total, uma pergunta por banda, gráfico sob o texto; seletor PT/EN no topo */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#121412);--ink:light-dark(#1b1d1a,#e9ebe6);--mut:light-dark(#5d625a,#a3a99f);--line:light-dark(#dfe2dc,#2e322d);--band:light-dark(#f2f4ef,#1a1d19);
---pas:light-dark(#e3c75a,#e8cf6a);--tmp:light-dark(#d64fa0,#e46cb3);--nat:light-dark(#1f8d49,#3fae68);--oag:light-dark(#a88a55,#b99c69);--out:light-dark(#b7bab4,#4c504a);--acc:light-dark(#c2410c,#fb923c)}
+--pas:light-dark(#e3c75a,#e8cf6a);--tmp:light-dark(#d64fa0,#e46cb3);--nat:light-dark(#1f8d49,#3fae68);--oag:light-dark(#a88a55,#b99c69);--out:light-dark(#b7bab4,#4c504a);--sim:light-dark(#6b6f68,#a3a99f);
+--r1:light-dark(#f3e7b0,#4a4220);--r2:light-dark(#e8cf6a,#76662a);--r3:light-dark(#d2ae35,#a88f33);--r4:light-dark(#ad8a1c,#d2b444);--r5:light-dark(#7a5f10,#f0d468);
+--t1:light-dark(#f6d3e7,#4a2338);--t2:light-dark(#eba5cc,#7a3560);--t3:light-dark(#dd6fae,#b04888);--t4:light-dark(#c2408c,#dd67ad);--t5:light-dark(#8f2463,#f29bcd);--acc:light-dark(#c2410c,#fb923c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 :root:not([data-lang=en]) [lang=en],:root[data-lang=en] [lang=pt]{display:none!important}
 *{box-sizing:border-box;min-width:0}
@@ -82,7 +85,7 @@ p{max-width:68ch}.mut{color:var(--mut);font-size:14px}.k{font-variant-numeric:ta
  <p lang="pt">Acompanhar só as pastagens de 1985 deixa de fora as que se formaram depois. Em <b>todos os quinquênios</b>, a área que passou de vegetação nativa para pastagem foi maior que a área que passou de pastagem para lavoura temporária. Isso vale para o domínio inteiro e para cada um dos dois conjuntos de células.</p>
  <p lang="en">Following only the 1985 pastures leaves out those formed later. In <b>every five-year interval</b>, the area that went from native vegetation to pasture was larger than the area that went from pasture to temporary crops. This holds for the whole domain and for each of the two sets of cells.</p>
  <div class="seg" role="group" aria-label="Recorte / Region" id="c-flx"></div>
- <div class="leg"><span><i class="sw" style="background:var(--nat)"></i><span lang="pt">Nativa → pastagem</span><span lang="en">Native → pasture</span></span><span><i class="sw" style="background:var(--tmp)"></i><span lang="pt">Pastagem → lavoura temporária</span><span lang="en">Pasture → temporary crops</span></span><span class="mut"><span lang="pt">Milhões de hectares por quinquênio · hachurado = 2020–2025, atualização diagnóstica</span><span lang="en">Million hectares per five-year interval · hatched = 2020–2025, diagnostic update</span></span></div>
+ <div class="leg"><span><i class="sw" style="background:var(--pas)"></i><span lang="pt">Nativa → pastagem</span><span lang="en">Native → pasture</span></span><span><i class="sw" style="background:var(--tmp)"></i><span lang="pt">Pastagem → lavoura temporária</span><span lang="en">Pasture → temporary crops</span></span><span class="mut"><span lang="pt">Milhões de hectares por quinquênio · hachurado = 2020–2025, atualização diagnóstica</span><span lang="en">Million hectares per five-year interval · hatched = 2020–2025, diagnostic update</span></span></div>
  <div class="rows" id="flx"></div>
  <p class="note" lang="pt">Os dois processos acontecem no mesmo período. Os dados não mostram que um causou o outro. São fluxos brutos entre o início e o fim de cada intervalo, sem descontar retornos de pastagem para vegetação nativa. No Cerrado, parte da passagem nativa → pastagem pode refletir oscilação de classificação entre savana aberta e pastagem.</p>
  <p class="note" lang="en">The two processes happen over the same period. The data do not show that one caused the other. These are gross flows between the start and end of each interval, with no deduction for pasture returning to native vegetation. In the Cerrado, part of the native → pasture flow may reflect classification switching between open savanna and pasture.</p>
@@ -93,7 +96,7 @@ p{max-width:68ch}.mut{color:var(--mut);font-size:14px}.k{font-variant-numeric:ta
 .tr{display:grid;grid-template-columns:minmax(0,1fr);gap:4px}
 .strip{display:grid;grid-template-columns:repeat(41,minmax(0,1fr));height:22px;border-radius:4px;overflow:hidden}
 .strip span:nth-child(n+37){opacity:.6}
-.tr .t{font-size:15px}.tr .w{font-size:12px;color:var(--mut)}.axis{display:flex;justify-content:space-between;font-size:12px;color:var(--mut)}
+.tr .t{font-size:15px}.tr .w{font-size:12px;color:var(--mut)}.axis{position:relative;height:18px;font-size:12px;color:var(--mut)}.axis span{position:absolute;top:0}.axis span:nth-child(2),.axis span:nth-child(3){transform:translateX(-50%)}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
 .stk{display:flex;height:16px;border-radius:0 4px 4px 0;overflow:hidden;transition:width .5s}.stk span{height:100%}
 @media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
@@ -107,7 +110,7 @@ p{max-width:68ch}.mut{color:var(--mut);font-size:14px}.k{font-variant-numeric:ta
   <div>
    <h3><span lang="pt">Quatro percursos, ano a ano</span><span lang="en">Four pathways, year by year</span></h3>
    <div class="traj" id="traj"></div>
-   <div class="axis"><span>1985</span><span>2005</span><span>2020</span><span>2025</span></div>
+   <div class="axis"><span style="left:0">1985</span><span style="left:48.78%">2005</span><span style="left:86.59%">2020</span><span style="right:0">2025</span></div>
    <p class="mut" id="traj-nota"></p>
   </div>
   <div>
@@ -189,7 +192,7 @@ const a20=D.coorte.dominio.anos[7];document.querySelectorAll('.h-pas').forEach(e
 
 /* ---------- 2 — fluxos pareados por quinquênio ---------- */
 let flx='dominio';
-function pares(el,rows,max,ratio=true){el.innerHTML=rows.map(r=>`<div class="row${r.diag?' diag':''}"><span class="lab">${iv(r.t0,r.t1)}</span><div class="bar" style="width:${r.nat_pas/max*100}%;background:var(--nat)"></div><span class="v">${f1(r.nat_pas)}</span><span></span><div class="bar" style="width:${r.pas_tmp/max*100}%;background:var(--tmp)"></div><span class="v">${f1(r.pas_tmp)}</span><span class="ratio">${ratio&&r.pas_tmp>0?L('nativa→pastagem = ','native→pasture = ')+f1(r.nat_pas/r.pas_tmp)+L('× pastagem→lavoura','× pasture→crops'):''}</span></div>`).join('')}
+function pares(el,rows,max,ratio=true){el.innerHTML=rows.map(r=>`<div class="row${r.diag?' diag':''}"><span class="lab">${iv(r.t0,r.t1)}</span><div class="bar" style="width:${r.nat_pas/max*100}%;background:var(--pas)"></div><span class="v">${f1(r.nat_pas)}</span><span></span><div class="bar" style="width:${r.pas_tmp/max*100}%;background:var(--tmp)"></div><span class="v">${f1(r.pas_tmp)}</span><span class="ratio">${ratio&&r.pas_tmp>0?L('nativa→pastagem = ','native→pasture = ')+f1(r.nat_pas/r.pas_tmp)+L('× pastagem→lavoura','× pasture→crops'):''}</span></div>`).join('')}
 const mx=k=>Math.max(...D.fluxos[k].flatMap(r=>[r.nat_pas,r.pas_tmp]));
 const drawF=()=>pares(document.getElementById('flx'),D.fluxos[flx],mx(flx));
 const segFlx=seg(document.getElementById('c-flx'),()=>flx,k=>{flx=k;drawF()},REC);
@@ -233,12 +236,13 @@ const css=n=>{probe.style.color=`var(${n})`;return getComputedStyle(probe).color
 const rgb=n=>(css(n).match(/[\d.]+/g)||[0,0,0]).slice(0,3).map(Number);
 function cls(v){let k=0;while(k<LIM.length&&v>=LIM[k])k++;return k}
 const AL=[0,.22,.4,.58,.78,1];const seq=(c,k)=>k===0?null:`rgba(${c.join(',')},${AL[k]})`;
-let PAL={};const pal=()=>{PAL={nat:rgb('--nat'),tmp:rgb('--tmp'),oag:rgb('--oag'),base:css('--line'),ink:css('--ink')}};
-function corDe(r,c){if(cam==='r')return seq(PAL.nat,cls(r));if(cam==='c')return seq(PAL.tmp,cls(c));
- const s=r+c;if(s<LIM[0])return null;const d=(c-r)/s;const k=cls(s);const base=d>0.2?PAL.tmp:d<-0.2?PAL.nat:PAL.oag;return seq(base,Math.max(2,k))}
+let PAL={};const pal=()=>{PAL={tmp:rgb('--tmp'),sim:rgb('--sim'),rp:['--r1','--r2','--r3','--r4','--r5'].map(css),tp:['--t1','--t2','--t3','--t4','--t5'].map(css),base:css('--line'),ink:css('--ink')}};
+const rp=k=>k===0?null:PAL.rp[k-1],tp=k=>k===0?null:PAL.tp[k-1];/* escala ocre opaca: o amarelo com transparência some sobre o fundo claro */
+function corDe(r,c){if(cam==='r')return rp(cls(r));if(cam==='c')return tp(cls(c));
+ const s=r+c;if(s<LIM[0])return null;const d=(c-r)/s;const k=cls(s);const kk=Math.max(2,k);return d>0.2?tp(kk):d<-0.2?rp(kk):seq(PAL.sim,kk)}
 function legM(){const el=document.getElementById('leg-m');const lab=LANG==='en'?['0.5','2','5','10','20%']:['0,5','2','5','10','20%'];
- if(cam==='pred'){el.innerHTML=`<div class="leg" style="margin:0;flex-direction:column;gap:4px"><span><i class="sw" style="background:var(--nat)"></i>${L('Predomina nativa→pastagem','Native→pasture dominates')}</span><span><i class="sw" style="background:var(--oag)"></i>${L('Os dois em proporção parecida','Both in similar proportion')}</span><span><i class="sw" style="background:var(--tmp)"></i>${L('Predomina pastagem→lavoura','Pasture→crops dominates')}</span></div><div class="mut" style="font-size:12px;margin-top:6px">${L('Mais forte = mais área envolvida nos dois fluxos somados. Sem cor = menos de 0,5% da célula.','Stronger = more area in the two flows combined. No colour = less than 0.5% of the cell.')}</div>`;return}
- pal();const c=PAL[cam==='r'?'nat':'tmp'];el.innerHTML=`<div class="ramp">${[1,2,3,4,5].map(k=>`<span style="background:${seq(c,k)}"></span>`).join('')}</div><div class="rlab">${lab.map(x=>`<span>${x}</span>`).join('')}</div><div class="mut" style="font-size:12px">${L('Área do fluxo no quinquênio, em % da célula','Flow area in the interval, as % of the cell')}</div>`}
+ if(cam==='pred'){el.innerHTML=`<div class="leg" style="margin:0;flex-direction:column;gap:4px"><span><i class="sw" style="background:var(--r4)"></i>${L('Predomina nativa→pastagem','Native→pasture dominates')}</span><span><i class="sw" style="background:var(--sim)"></i>${L('Os dois em proporção parecida','Both in similar proportion')}</span><span><i class="sw" style="background:var(--t4)"></i>${L('Predomina pastagem→lavoura','Pasture→crops dominates')}</span></div><div class="mut" style="font-size:12px;margin-top:6px">${L('Mais forte = mais área envolvida nos dois fluxos somados. Sem cor = menos de 0,5% da célula.','Stronger = more area in the two flows combined. No colour = less than 0.5% of the cell.')}</div>`;return}
+ pal();el.innerHTML=`<div class="ramp">${[1,2,3,4,5].map(k=>`<span style="background:${cam==='r'?rp(k):tp(k)}"></span>`).join('')}</div><div class="rlab">${lab.map(x=>`<span>${x}</span>`).join('')}</div><div class="mut" style="font-size:12px">${L('Área do fluxo no quinquênio, em % da célula','Flow area in the interval, as % of the cell')}</div>`}
 function proj(){const W=cv.clientWidth,H=cv.clientHeight;const k0=Math.cos(-10*Math.PI/180);
  const x0=-74.2,x1=-41.0,y0=-25.0,y1=5.6;const s=Math.min(W/((x1-x0)*k0),H/(y1-y0));const ox=(W-(x1-x0)*k0*s)/2,oy=(H-(y1-y0)*s)/2;
  return{f:(lo,la)=>[ox+(lo-x0)*k0*s,oy+(y1-la)*s],inv:(px,py)=>[(px-ox)/(k0*s)+x0,y1-(py-oy)/s]}}
