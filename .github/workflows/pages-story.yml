@@ -1,0 +1,40 @@
+# Publica a página narrativa (story/site/) no GitHub Pages.
+# Roda sozinho quando algo em story/site/ muda no branch main,
+# ou manualmente pela aba Actions ("Run workflow").
+name: Publicar pagina story
+
+on:
+  push:
+    branches: [main]
+    paths: ['story/site/**']
+  workflow_dispatch:
+
+# Permissões mínimas: ler o repositório e publicar no Pages
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Evita duas publicações ao mesmo tempo
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+      - name: Configurar o Pages
+        uses: actions/configure-pages@v5
+      - name: Empacotar só a pasta story/site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: story/site
+      - name: Publicar
+        id: deployment
+        uses: actions/deploy-pages@v4
