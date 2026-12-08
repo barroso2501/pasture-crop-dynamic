@@ -1,0 +1,539 @@
+{
+ "fontes": {
+  "coorte": {
+   "arquivo": "outputs/validation/phase9_gap_resolution_v1/canonical_fixed_1985_pasture_cohort_summary_v1.csv",
+   "sha256": "f2e69d49999ec12e172a42365b3ffa4ff29d4afbd8c743057e92cde69b04fb85"
+  },
+  "processos_bioma": {
+   "arquivo": "outputs/summary/phase7_biome_comparison_v1/canonical_phase7_biome_process_summary_v1.csv",
+   "sha256": "fc2d5d1d5a764f4f54beefb1a90e34246b15ab40c9cae18a84c2f5c15d67a397"
+  },
+  "processos_dominio": {
+   "arquivo": "outputs/validation/phase2_spatial_metrics/canonical_spatial_metrics_summary_v1.csv",
+   "sha256": "4d9a4ee8d9fefa5e281be3a765e20509756c7bb29f86046aaf6d87a1b9314bdf"
+  },
+  "entrada_reentrada": {
+   "arquivo": "outputs/summary/rq2_entry_reentry_v4_4/canonical_entry_reentry_interval_composition_v4_4.csv",
+   "sha256": "65168d0e28302b9a87825876d9a4ba5a285c5fc1f08005fcbcd5d966814299cc"
+  }
+ },
+ "commit": "97e2fbb",
+ "coorte": {
+  "dominio": {
+   "total_ha": 49035870.5671821,
+   "anos": [
+    {
+     "ano": 1985,
+     "diag": 0,
+     "pas": 100.0,
+     "tmp": 0.0,
+     "oag": 0.0,
+     "nat": 0.0,
+     "out": 0.0
+    },
+    {
+     "ano": 1990,
+     "diag": 0,
+     "pas": 90.59,
+     "tmp": 2.96,
+     "oag": 2.04,
+     "nat": 4.17,
+     "out": 0.24
+    },
+    {
+     "ano": 1995,
+     "diag": 0,
+     "pas": 86.41,
+     "tmp": 5.24,
+     "oag": 2.53,
+     "nat": 5.42,
+     "out": 0.39
+    },
+    {
+     "ano": 2000,
+     "diag": 0,
+     "pas": 83.13,
+     "tmp": 7.12,
+     "oag": 3.37,
+     "nat": 5.89,
+     "out": 0.49
+    },
+    {
+     "ano": 2005,
+     "diag": 0,
+     "pas": 78.16,
+     "tmp": 10.87,
+     "oag": 4.25,
+     "nat": 6.13,
+     "out": 0.59
+    },
+    {
+     "ano": 2010,
+     "diag": 0,
+     "pas": 73.47,
+     "tmp": 13.54,
+     "oag": 5.89,
+     "nat": 6.39,
+     "out": 0.7
+    },
+    {
+     "ano": 2015,
+     "diag": 0,
+     "pas": 67.67,
+     "tmp": 17.06,
+     "oag": 7.79,
+     "nat": 6.7,
+     "out": 0.77
+    },
+    {
+     "ano": 2020,
+     "diag": 0,
+     "pas": 63.13,
+     "tmp": 19.94,
+     "oag": 9.22,
+     "nat": 6.82,
+     "out": 0.88
+    },
+    {
+     "ano": 2025,
+     "diag": 1,
+     "pas": 58.22,
+     "tmp": 21.42,
+     "oag": 12.95,
+     "nat": 6.43,
+     "out": 0.99
+    }
+   ]
+  },
+  "amazonia": {
+   "total_ha": 7747336.72477326,
+   "anos": [
+    {
+     "ano": 1985,
+     "diag": 0,
+     "pas": 100.0,
+     "tmp": 0.0,
+     "oag": 0.0,
+     "nat": 0.0,
+     "out": 0.0
+    },
+    {
+     "ano": 1990,
+     "diag": 0,
+     "pas": 90.43,
+     "tmp": 0.3,
+     "oag": 2.56,
+     "nat": 6.34,
+     "out": 0.38
+    },
+    {
+     "ano": 1995,
+     "diag": 0,
+     "pas": 87.67,
+     "tmp": 0.7,
+     "oag": 2.88,
+     "nat": 8.29,
+     "out": 0.47
+    },
+    {
+     "ano": 2000,
+     "diag": 0,
+     "pas": 87.59,
+     "tmp": 1.21,
+     "oag": 2.88,
+     "nat": 7.86,
+     "out": 0.46
+    },
+    {
+     "ano": 2005,
+     "diag": 0,
+     "pas": 85.73,
+     "tmp": 3.71,
+     "oag": 2.49,
+     "nat": 7.59,
+     "out": 0.48
+    },
+    {
+     "ano": 2010,
+     "diag": 0,
+     "pas": 83.92,
+     "tmp": 5.2,
+     "oag": 2.81,
+     "nat": 7.62,
+     "out": 0.45
+    },
+    {
+     "ano": 2015,
+     "diag": 0,
+     "pas": 78.88,
+     "tmp": 8.85,
+     "oag": 3.22,
+     "nat": 8.54,
+     "out": 0.51
+    },
+    {
+     "ano": 2020,
+     "diag": 0,
+     "pas": 74.82,
+     "tmp": 12.02,
+     "oag": 3.37,
+     "nat": 9.21,
+     "out": 0.58
+    },
+    {
+     "ano": 2025,
+     "diag": 1,
+     "pas": 71.64,
+     "tmp": 14.12,
+     "oag": 4.81,
+     "nat": 8.68,
+     "out": 0.75
+    }
+   ]
+  },
+  "cerrado": {
+   "total_ha": 41288533.8424089,
+   "anos": [
+    {
+     "ano": 1985,
+     "diag": 0,
+     "pas": 100.0,
+     "tmp": 0.0,
+     "oag": 0.0,
+     "nat": 0.0,
+     "out": 0.0
+    },
+    {
+     "ano": 1990,
+     "diag": 0,
+     "pas": 90.62,
+     "tmp": 3.46,
+     "oag": 1.95,
+     "nat": 3.76,
+     "out": 0.22
+    },
+    {
+     "ano": 1995,
+     "diag": 0,
+     "pas": 86.18,
+     "tmp": 6.1,
+     "oag": 2.46,
+     "nat": 4.88,
+     "out": 0.38
+    },
+    {
+     "ano": 2000,
+     "diag": 0,
+     "pas": 82.3,
+     "tmp": 8.23,
+     "oag": 3.46,
+     "nat": 5.52,
+     "out": 0.49
+    },
+    {
+     "ano": 2005,
+     "diag": 0,
+     "pas": 76.75,
+     "tmp": 12.21,
+     "oag": 4.58,
+     "nat": 5.85,
+     "out": 0.61
+    },
+    {
+     "ano": 2010,
+     "diag": 0,
+     "pas": 71.51,
+     "tmp": 15.11,
+     "oag": 6.47,
+     "nat": 6.16,
+     "out": 0.74
+    },
+    {
+     "ano": 2015,
+     "diag": 0,
+     "pas": 65.57,
+     "tmp": 18.61,
+     "oag": 8.65,
+     "nat": 6.36,
+     "out": 0.82
+    },
+    {
+     "ano": 2020,
+     "diag": 0,
+     "pas": 60.94,
+     "tmp": 21.43,
+     "oag": 10.32,
+     "nat": 6.37,
+     "out": 0.94
+    },
+    {
+     "ano": 2025,
+     "diag": 1,
+     "pas": 55.7,
+     "tmp": 22.79,
+     "oag": 14.48,
+     "nat": 6.01,
+     "out": 1.03
+    }
+   ]
+  }
+ },
+ "fluxos": {
+  "dominio": [
+   {
+    "t0": 1985,
+    "t1": 1990,
+    "diag": 0,
+    "nat_pas": 16.427,
+    "pas_tmp": 1.45
+   },
+   {
+    "t0": 1990,
+    "t1": 1995,
+    "diag": 0,
+    "nat_pas": 16.854,
+    "pas_tmp": 1.639
+   },
+   {
+    "t0": 1995,
+    "t1": 2000,
+    "diag": 0,
+    "nat_pas": 15.647,
+    "pas_tmp": 1.81
+   },
+   {
+    "t0": 2000,
+    "t1": 2005,
+    "diag": 0,
+    "nat_pas": 16.926,
+    "pas_tmp": 3.504
+   },
+   {
+    "t0": 2005,
+    "t1": 2010,
+    "diag": 0,
+    "nat_pas": 10.058,
+    "pas_tmp": 2.826
+   },
+   {
+    "t0": 2010,
+    "t1": 2015,
+    "diag": 0,
+    "nat_pas": 8.698,
+    "pas_tmp": 4.975
+   },
+   {
+    "t0": 2015,
+    "t1": 2020,
+    "diag": 0,
+    "nat_pas": 9.017,
+    "pas_tmp": 3.916
+   },
+   {
+    "t0": 2020,
+    "t1": 2025,
+    "diag": 1,
+    "nat_pas": 10.039,
+    "pas_tmp": 2.086
+   }
+  ],
+  "amazonia": [
+   {
+    "t0": 1985,
+    "t1": 1990,
+    "diag": 0,
+    "nat_pas": 5.036,
+    "pas_tmp": 0.023
+   },
+   {
+    "t0": 1990,
+    "t1": 1995,
+    "diag": 0,
+    "nat_pas": 7.942,
+    "pas_tmp": 0.068
+   },
+   {
+    "t0": 1995,
+    "t1": 2000,
+    "diag": 0,
+    "nat_pas": 8.955,
+    "pas_tmp": 0.139
+   },
+   {
+    "t0": 2000,
+    "t1": 2005,
+    "diag": 0,
+    "nat_pas": 10.583,
+    "pas_tmp": 0.663
+   },
+   {
+    "t0": 2005,
+    "t1": 2010,
+    "diag": 0,
+    "nat_pas": 5.879,
+    "pas_tmp": 0.798
+   },
+   {
+    "t0": 2010,
+    "t1": 2015,
+    "diag": 0,
+    "nat_pas": 4.277,
+    "pas_tmp": 1.884
+   },
+   {
+    "t0": 2015,
+    "t1": 2020,
+    "diag": 0,
+    "nat_pas": 5.142,
+    "pas_tmp": 1.527
+   },
+   {
+    "t0": 2020,
+    "t1": 2025,
+    "diag": 1,
+    "nat_pas": 5.078,
+    "pas_tmp": 1.003
+   }
+  ],
+  "cerrado": [
+   {
+    "t0": 1985,
+    "t1": 1990,
+    "diag": 0,
+    "nat_pas": 11.392,
+    "pas_tmp": 1.427
+   },
+   {
+    "t0": 1990,
+    "t1": 1995,
+    "diag": 0,
+    "nat_pas": 8.912,
+    "pas_tmp": 1.57
+   },
+   {
+    "t0": 1995,
+    "t1": 2000,
+    "diag": 0,
+    "nat_pas": 6.691,
+    "pas_tmp": 1.671
+   },
+   {
+    "t0": 2000,
+    "t1": 2005,
+    "diag": 0,
+    "nat_pas": 6.343,
+    "pas_tmp": 2.841
+   },
+   {
+    "t0": 2005,
+    "t1": 2010,
+    "diag": 0,
+    "nat_pas": 4.179,
+    "pas_tmp": 2.028
+   },
+   {
+    "t0": 2010,
+    "t1": 2015,
+    "diag": 0,
+    "nat_pas": 4.42,
+    "pas_tmp": 3.091
+   },
+   {
+    "t0": 2015,
+    "t1": 2020,
+    "diag": 0,
+    "nat_pas": 3.875,
+    "pas_tmp": 2.39
+   },
+   {
+    "t0": 2020,
+    "t1": 2025,
+    "diag": 1,
+    "nat_pas": 4.96,
+    "pas_tmp": 1.083
+   }
+  ]
+ },
+ "origem_pas_tmp": [
+  {
+   "t0": 1985,
+   "t1": 1990,
+   "diag": 0,
+   "total": 1.45,
+   "inicial": 1.45,
+   "primeira": 0.0,
+   "reentrada": 0.0,
+   "incerto_ha": 0.0
+  },
+  {
+   "t0": 1990,
+   "t1": 1995,
+   "diag": 0,
+   "total": 1.639,
+   "inicial": 1.154,
+   "primeira": 0.474,
+   "reentrada": 0.011,
+   "incerto_ha": 4.3
+  },
+  {
+   "t0": 1995,
+   "t1": 2000,
+   "diag": 0,
+   "total": 1.81,
+   "inicial": 1.035,
+   "primeira": 0.689,
+   "reentrada": 0.085,
+   "incerto_ha": 12.0
+  },
+  {
+   "t0": 2000,
+   "t1": 2005,
+   "diag": 0,
+   "total": 3.504,
+   "inicial": 1.709,
+   "primeira": 1.553,
+   "reentrada": 0.243,
+   "incerto_ha": 38.0
+  },
+  {
+   "t0": 2005,
+   "t1": 2010,
+   "diag": 0,
+   "total": 2.826,
+   "inicial": 1.164,
+   "primeira": 1.379,
+   "reentrada": 0.283,
+   "incerto_ha": 34.1
+  },
+  {
+   "t0": 2010,
+   "t1": 2015,
+   "diag": 0,
+   "total": 4.975,
+   "inicial": 1.709,
+   "primeira": 2.757,
+   "reentrada": 0.509,
+   "incerto_ha": 42.3
+  },
+  {
+   "t0": 2015,
+   "t1": 2020,
+   "diag": 0,
+   "total": 3.916,
+   "inicial": 1.217,
+   "primeira": 2.183,
+   "reentrada": 0.516,
+   "incerto_ha": 28.9
+  },
+  {
+   "t0": 2020,
+   "t1": 2025,
+   "diag": 1,
+   "total": 2.086,
+   "inicial": 0.42,
+   "primeira": 1.125,
+   "reentrada": 0.541,
+   "incerto_ha": 23.3
+  }
+ ]
+}

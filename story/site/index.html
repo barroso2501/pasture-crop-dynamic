@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pastagem, lavoura e vegetação nativa · Pasture, crops and native vegetation</title>
+<meta name="claude:search" content="Bilingual (Portuguese/English) narrative page in five movements on how pasture, temporary crops and native vegetation change in the Cerrado and Amazon, 1985–2025. Readers follow 100 hectares of 1985 pasture, compare five-year flows, see which pastures crops took over and explore a hexagon map. Land-cover legend colours, with provenance notes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sóbria, de mesa de gráficos de jornal; números poucos e rastreáveis
+   IDEA: uma legenda de mapa de uso do solo que ganha vida — cada quadrado é um hectare
+   PICTURE: grade de 100 hectares da pastagem de 1985, que muda de cor com o ano
+   COLOUR and TYPE: cores de legenda (pastagem amarela, lavoura rosa, nativa verde) sobre branco; Libre Franklin + Source Sans 3
+   LAYOUT: bandas de largura total, uma pergunta por banda, gráfico sob o texto; seletor PT/EN no topo */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121412);--ink:light-dark(#1b1d1a,#e9ebe6);--mut:light-dark(#5d625a,#a3a99f);--line:light-dark(#dfe2dc,#2e322d);--band:light-dark(#f2f4ef,#1a1d19);
+--pas:light-dark(#e3c75a,#e8cf6a);--tmp:light-dark(#d64fa0,#e46cb3);--nat:light-dark(#1f8d49,#3fae68);--oag:light-dark(#a88a55,#b99c69);--out:light-dark(#b7bab4,#4c504a);--acc:light-dark(#c2410c,#fb923c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root:not([data-lang=en]) [lang=en],:root[data-lang=en] [lang=pt]{display:none!important}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Libre Franklin",sans-serif;line-height:1.08;text-wrap:balance;margin:0 0 .5em}h1{font-size:clamp(32px,5vw,50px);font-weight:800}h2{font-size:clamp(26px,3.2vw,36px);font-weight:700}
+h3{font:700 18px "Libre Franklin",sans-serif;margin:8px 0 0}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.in{max-width:1180px;margin:0 auto}.alt{background:var(--band)}
+p{max-width:68ch}.mut{color:var(--mut);font-size:14px}.k{font-variant-numeric:tabular-nums;white-space:nowrap}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;flex-wrap:wrap}.seg button{font:600 15px "Source Sans 3",sans-serif;min-height:44px;padding:0 16px;border:0;background:transparent;color:var(--ink);cursor:pointer}.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:6px}
+.leg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin:12px 0}
+.note{border-left:3px solid var(--acc);padding:6px 0 6px 14px;font-size:15px;max-width:72ch;margin:18px 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:clamp(16px,3vw,32px)}
+.top .seg button{padding:0 14px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center}
+.waffle{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;aspect-ratio:1;max-width:460px;width:100%;margin-top:12px}
+.waffle i{border-radius:3px;transition:background .45s}
+.yr{display:flex;align-items:center;gap:12px;margin:14px 0 4px;max-width:460px}.yr input{flex:1;accent-color:var(--acc);min-height:44px}
+.readout{display:grid;grid-template-columns:repeat(4,auto);gap:4px 20px;font-size:15px;margin-top:10px;justify-content:start}
+.readout b{font:700 22px "Libre Franklin",sans-serif;display:block}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.readout{grid-template-columns:repeat(2,auto)}}
+</style>
+<section class="band" id="m1"><div class="in">
+ <div class="top">
+  <p class="mut" style="margin:0"><span lang="pt">Contabilidade de estoques e fluxos · Cerrado e Amazônia · MapBiomas Coleção 11</span><span lang="en">Stock-and-flow accounting · Cerrado and Amazon · MapBiomas Collection 11</span></p>
+  <div class="seg" role="group" aria-label="Idioma / Language" id="c-lang"><button data-l="pt" aria-pressed="true">PT</button><button data-l="en" aria-pressed="false">EN</button></div>
+ </div>
+ <div class="hero">
+ <div>
+  <h1 lang="pt">Quando a lavoura ocupa uma pastagem, o que acontece no restante do território?</h1>
+  <h1 lang="en">When crops take over a pasture, what is happening across the rest of the landscape?</h1>
+  <p lang="pt">Comece pelas terras que eram pastagem em 1985. <b>De cada 100 hectares, cerca de <span class="k h-pas">63</span> eram pastagem em 2020 e <span class="k h-tmp">20</span> eram lavoura temporária.</b> O restante se distribuía entre outros usos agrícolas e vegetação nativa.</p>
+  <p lang="en">Start with the land that was pasture in 1985. <b>Of every 100 hectares, about <span class="k h-pas">63</span> were pasture in 2020 and <span class="k h-tmp">20</span> were temporary crops.</b> The rest was split between other agricultural uses and native vegetation.</p>
+  <p class="mut" lang="pt">Isso compara o primeiro e o último ano. Um hectare que aparece como pastagem nas duas pontas pode ter passado por lavoura no meio. Esta etapa não acompanha a sobrevivência contínua da pastagem.</p>
+  <p class="mut" lang="en">This compares the first and the last year only. A hectare that is pasture at both ends may have been cropland in between. This step does not track continuous pasture survival.</p>
+ </div>
+ <div>
+  <div class="seg" role="group" aria-label="Recorte / Region" id="c-rec"></div>
+  <div class="waffle" id="waffle" role="img"></div>
+  <div class="yr"><label for="ano" class="mut"><span lang="pt">Ano</span><span lang="en">Year</span></label><input type="range" id="ano" min="0" max="8" step="1" value="7"><b id="ano-l" style="font:800 28px 'Libre Franklin'">2020</b></div>
+  <div class="readout" id="readout"></div>
+  <p class="mut" id="w-nota"></p>
+ </div>
+ </div>
+</div></section>
+
+<style>
+.rows{display:grid;gap:14px;margin-top:18px}
+.row{display:grid;grid-template-columns:88px minmax(0,1fr) 92px;gap:4px 12px;align-items:center}
+.row .lab{font:600 15px "Source Sans 3";white-space:nowrap}.row .bar{height:16px;border-radius:0 4px 4px 0;transition:width .5s}
+.row .v{font-size:14px;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.row.diag .bar,.row.diag .stk{background-image:repeating-linear-gradient(135deg,transparent 0 5px,rgba(255,255,255,.45) 5px 8px)}
+.ratio{grid-column:2/4;font-size:13px;color:var(--mut)}
+@media(max-width:520px){.row{grid-template-columns:62px minmax(0,1fr) 64px}}
+</style>
+<section class="band alt" id="m2"><div class="in">
+ <h2 lang="pt">Enquanto algumas pastagens viravam lavoura, outras surgiam sobre vegetação nativa</h2>
+ <h2 lang="en">While some pastures became cropland, new pastures were opening on native vegetation</h2>
+ <p lang="pt">Acompanhar só as pastagens de 1985 deixa de fora as que se formaram depois. Em <b>todos os quinquênios</b>, a área que passou de vegetação nativa para pastagem foi maior que a área que passou de pastagem para lavoura temporária. Isso vale para o domínio inteiro e para cada um dos dois conjuntos de células.</p>
+ <p lang="en">Following only the 1985 pastures leaves out those formed later. In <b>every five-year interval</b>, the area that went from native vegetation to pasture was larger than the area that went from pasture to temporary crops. This holds for the whole domain and for each of the two sets of cells.</p>
+ <div class="seg" role="group" aria-label="Recorte / Region" id="c-flx"></div>
+ <div class="leg"><span><i class="sw" style="background:var(--nat)"></i><span lang="pt">Nativa → pastagem</span><span lang="en">Native → pasture</span></span><span><i class="sw" style="background:var(--tmp)"></i><span lang="pt">Pastagem → lavoura temporária</span><span lang="en">Pasture → temporary crops</span></span><span class="mut"><span lang="pt">Milhões de hectares por quinquênio · hachurado = 2020–2025, atualização diagnóstica</span><span lang="en">Million hectares per five-year interval · hatched = 2020–2025, diagnostic update</span></span></div>
+ <div class="rows" id="flx"></div>
+ <p class="note" lang="pt">Os dois processos acontecem no mesmo período. Os dados não mostram que um causou o outro. São fluxos brutos entre o início e o fim de cada intervalo, sem descontar retornos de pastagem para vegetação nativa. No Cerrado, parte da passagem nativa → pastagem pode refletir oscilação de classificação entre savana aberta e pastagem.</p>
+ <p class="note" lang="en">The two processes happen over the same period. The data do not show that one caused the other. These are gross flows between the start and end of each interval, with no deduction for pasture returning to native vegetation. In the Cerrado, part of the native → pasture flow may reflect classification switching between open savanna and pasture.</p>
+</div></section>
+
+<style>
+.traj{display:grid;gap:14px;margin:16px 0 8px}
+.tr{display:grid;grid-template-columns:minmax(0,1fr);gap:4px}
+.strip{display:grid;grid-template-columns:repeat(41,minmax(0,1fr));height:22px;border-radius:4px;overflow:hidden}
+.strip span:nth-child(n+37){opacity:.6}
+.tr .t{font-size:15px}.tr .w{font-size:12px;color:var(--mut)}.axis{display:flex;justify-content:space-between;font-size:12px;color:var(--mut)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.stk{display:flex;height:16px;border-radius:0 4px 4px 0;overflow:hidden;transition:width .5s}.stk span{height:100%}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="m3"><div class="in">
+ <h2 lang="pt">“Pastagem” reúne histórias diferentes</h2>
+ <h2 lang="en">“Pasture” holds different histories</h2>
+ <p lang="pt">Uma pastagem vista num ano pode existir desde o começo da série, ter surgido depois ou ser um retorno após outro uso. Então cabe perguntar: <b>a lavoura está ocupando quais dessas pastagens?</b></p>
+ <p lang="en">A pasture seen in a given year may have existed since the start of the series, may have appeared later, or may be a return after another use. So the question is: <b>which of these pastures are crops taking over?</b></p>
+ <div class="two">
+  <div>
+   <h3><span lang="pt">Quatro percursos, ano a ano</span><span lang="en">Four pathways, year by year</span></h3>
+   <div class="traj" id="traj"></div>
+   <div class="axis"><span>1985</span><span>2005</span><span>2020</span><span>2025</span></div>
+   <p class="mut" id="traj-nota"></p>
+  </div>
+  <div>
+   <h3><span lang="pt">De onde vem a lavoura que ocupou pastagem</span><span lang="en">Where the crops on pasture came from</span></h3>
+   <div class="leg"><span><i class="sw" style="background:var(--pas)"></i><span lang="pt">Pastagem já presente em 1985</span><span lang="en">Pasture already present in 1985</span></span><span><i class="sw" style="background:var(--oag)"></i><span lang="pt">Primeira entrada observada</span><span lang="en">First observed entry</span></span><span><i class="sw" style="background:var(--acc)"></i><span lang="pt">Reentrada</span><span lang="en">Re-entry</span></span></div>
+   <div class="rows" id="orig"></div>
+   <p class="mut" id="orig-nota"></p>
+  </div>
+ </div>
+</div></section>
+
+<style>
+.sm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,48px)}.sm h3{margin:0 0 6px}
+.mapwrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(16px,3vw,40px);align-items:start;margin:18px 0 34px}
+.map{position:relative;width:100%;aspect-ratio:1/0.96;max-width:760px}.map canvas{position:absolute;inset:0;width:100%;height:100%}
+.ctl{display:grid;gap:14px}.ctl .seg{display:flex}.ctl .seg button{flex:1 1 auto;padding:0 10px}
+.ramp{display:flex;height:12px;border-radius:3px;overflow:hidden;margin-top:6px}.ramp span{flex:1}
+.rlab{display:flex;justify-content:space-between;font-size:12px;color:var(--mut)}
+.tip{position:absolute;pointer-events:none;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:6px 10px;font-size:13px;line-height:1.4;box-shadow:0 4px 14px rgba(0,0,0,.15);display:none;white-space:nowrap;z-index:2}
+@media(max-width:860px){.mapwrap{grid-template-columns:minmax(0,1fr)}}@media(max-width:700px){.sm{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band alt" id="m4"><div class="in">
+ <h2 lang="pt">Essas mudanças acontecem nos mesmos lugares?</h2>
+ <h2 lang="en">Do these changes happen in the same places?</h2>
+ <p lang="pt">A passagem de pastagem para lavoura pesa muito mais no conjunto de células associado ao Cerrado. A formação de pastagem sobre vegetação nativa é expressiva nos dois. No mapa, veja onde cada processo se concentra e onde eles se encontram nas mesmas células.</p>
+ <p lang="en">Pasture-to-crop change weighs far more in the set of cells associated with the Cerrado. Pasture formation on native vegetation is substantial in both. The map shows where each process concentrates and where they meet in the same cells.</p>
+ <div class="mapwrap" id="mapa">
+  <div class="map"><canvas id="mapc"></canvas><div class="tip" id="tip"></div><p class="mut" id="mst" style="position:absolute;top:0;left:0;margin:0"></p></div>
+  <div class="ctl">
+   <div><div class="mut" style="margin-bottom:4px"><span lang="pt">O que mostrar</span><span lang="en">Show</span></div><div class="seg" role="group" aria-label="Camada / Layer" id="c-cam"></div></div>
+   <div><label for="int" class="mut"><span lang="pt">Quinquênio</span><span lang="en">Five-year interval</span></label><div style="display:flex;align-items:center;gap:10px"><input type="range" id="int" min="0" max="7" step="1" value="6" style="flex:1;accent-color:var(--acc);min-height:44px"><b class="k" id="int-l" style="font:700 20px 'Libre Franklin'">2015–20</b></div></div>
+   <div id="leg-m"></div>
+   <p class="mut" id="m-resumo" style="margin:0"></p>
+   <p class="mut" style="margin:0" lang="pt">Cada hexágono tem cerca de 20.000 ha. A linha escura separa as células de atribuição primária à Amazônia (acima) e ao Cerrado. Toque ou passe o cursor sobre uma célula para ver os valores.</p>
+   <p class="mut" style="margin:0" lang="en">Each hexagon covers about 20,000 ha. The dark line separates cells primarily assigned to the Amazon (above) from those assigned to the Cerrado. Tap or hover over a cell to see its values.</p>
+  </div>
+ </div>
+ <div class="sm"><div><h3><span lang="pt">Conjunto associado à Amazônia</span><span lang="en">Amazon-associated cells</span></h3><div class="rows" id="sm-am"></div></div><div><h3><span lang="pt">Conjunto associado ao Cerrado</span><span lang="en">Cerrado-associated cells</span></h3><div class="rows" id="sm-ce"></div></div></div>
+ <p class="mut" style="margin-top:22px;max-width:72ch" lang="pt">Os rótulos “Amazônia” e “Cerrado” vêm da atribuição primária de cada célula, não de um recorte exato por pixel. Os valores do mapa são fluxos entre os extremos de cada quinquênio, por célula.</p>
+ <p class="mut" style="margin-top:22px;max-width:72ch" lang="en">“Amazon” and “Cerrado” refer to each cell’s primary assignment, not to an exact pixel-level biome boundary. Map values are flows between the endpoints of each five-year interval, per cell.</p>
+</div></section>
+
+<section class="band" id="m5"><div class="in">
+ <h2 lang="pt">De volta à pergunta inicial</h2>
+ <h2 lang="en">Back to the opening question</h2>
+ <p style="font-size:20px;line-height:1.5;max-width:60ch" lang="pt">A expansão das lavouras sobre pastagens é uma parte importante da transformação agropecuária. Para entender o conjunto, é preciso acompanhar também onde surgem novas pastagens, quais áreas voltam a usos anteriores e como esses movimentos se distribuem pelo território.</p>
+ <p style="font-size:20px;line-height:1.5;max-width:60ch" lang="en">Crop expansion onto pasture is an important part of agricultural change. To understand the whole picture, we also need to follow where new pastures appear, which areas return to earlier uses and how these movements are distributed across the landscape.</p>
+ <details style="margin-top:28px"><summary style="cursor:pointer;font-weight:600;min-height:44px"><span lang="pt">Fontes e notas de leitura</span><span lang="en">Sources and reading notes</span></summary><div id="fontes" class="mut" style="font-size:14px"></div></details>
+</div></section>
+
+<script>
+{
+const D={"fontes":{"coorte":{"arquivo":"outputs/validation/phase9_gap_resolution_v1/canonical_fixed_1985_pasture_cohort_summary_v1.csv","sha256":"f2e69d49999ec12e172a42365b3ffa4ff29d4afbd8c743057e92cde69b04fb85"},"processos_bioma":{"arquivo":"outputs/summary/phase7_biome_comparison_v1/canonical_phase7_biome_process_summary_v1.csv","sha256":"fc2d5d1d5a764f4f54beefb1a90e34246b15ab40c9cae18a84c2f5c15d67a397"},"processos_dominio":{"arquivo":"outputs/validation/phase2_spatial_metrics/canonical_spatial_metrics_summary_v1.csv","sha256":"4d9a4ee8d9fefa5e281be3a765e20509756c7bb29f86046aaf6d87a1b9314bdf"},"entrada_reentrada":{"arquivo":"outputs/summary/rq2_entry_reentry_v4_4/canonical_entry_reentry_interval_composition_v4_4.csv","sha256":"65168d0e28302b9a87825876d9a4ba5a285c5fc1f08005fcbcd5d966814299cc"}},"commit":"97e2fbb","coorte":{"dominio":{"total_ha":49035870.5671821,"anos":[{"ano":1985,"diag":0,"pas":100.0,"tmp":0.0,"oag":0.0,"nat":0.0,"out":0.0},{"ano":1990,"diag":0,"pas":90.59,"tmp":2.96,"oag":2.04,"nat":4.17,"out":0.24},{"ano":1995,"diag":0,"pas":86.41,"tmp":5.24,"oag":2.53,"nat":5.42,"out":0.39},{"ano":2000,"diag":0,"pas":83.13,"tmp":7.12,"oag":3.37,"nat":5.89,"out":0.49},{"ano":2005,"diag":0,"pas":78.16,"tmp":10.87,"oag":4.25,"nat":6.13,"out":0.59},{"ano":2010,"diag":0,"pas":73.47,"tmp":13.54,"oag":5.89,"nat":6.39,"out":0.7},{"ano":2015,"diag":0,"pas":67.67,"tmp":17.06,"oag":7.79,"nat":6.7,"out":0.77},{"ano":2020,"diag":0,"pas":63.13,"tmp":19.94,"oag":9.22,"nat":6.82,"out":0.88},{"ano":2025,"diag":1,"pas":58.22,"tmp":21.42,"oag":12.95,"nat":6.43,"out":0.99}]},"amazonia":{"total_ha":7747336.72477326,"anos":[{"ano":1985,"diag":0,"pas":100.0,"tmp":0.0,"oag":0.0,"nat":0.0,"out":0.0},{"ano":1990,"diag":0,"pas":90.43,"tmp":0.3,"oag":2.56,"nat":6.34,"out":0.38},{"ano":1995,"diag":0,"pas":87.67,"tmp":0.7,"oag":2.88,"nat":8.29,"out":0.47},{"ano":2000,"diag":0,"pas":87.59,"tmp":1.21,"oag":2.88,"nat":7.86,"out":0.46},{"ano":2005,"diag":0,"pas":85.73,"tmp":3.71,"oag":2.49,"nat":7.59,"out":0.48},{"ano":2010,"diag":0,"pas":83.92,"tmp":5.2,"oag":2.81,"nat":7.62,"out":0.45},{"ano":2015,"diag":0,"pas":78.88,"tmp":8.85,"oag":3.22,"nat":8.54,"out":0.51},{"ano":2020,"diag":0,"pas":74.82,"tmp":12.02,"oag":3.37,"nat":9.21,"out":0.58},{"ano":2025,"diag":1,"pas":71.64,"tmp":14.12,"oag":4.81,"nat":8.68,"out":0.75}]},"cerrado":{"total_ha":41288533.8424089,"anos":[{"ano":1985,"diag":0,"pas":100.0,"tmp":0.0,"oag":0.0,"nat":0.0,"out":0.0},{"ano":1990,"diag":0,"pas":90.62,"tmp":3.46,"oag":1.95,"nat":3.76,"out":0.22},{"ano":1995,"diag":0,"pas":86.18,"tmp":6.1,"oag":2.46,"nat":4.88,"out":0.38},{"ano":2000,"diag":0,"pas":82.3,"tmp":8.23,"oag":3.46,"nat":5.52,"out":0.49},{"ano":2005,"diag":0,"pas":76.75,"tmp":12.21,"oag":4.58,"nat":5.85,"out":0.61},{"ano":2010,"diag":0,"pas":71.51,"tmp":15.11,"oag":6.47,"nat":6.16,"out":0.74},{"ano":2015,"diag":0,"pas":65.57,"tmp":18.61,"oag":8.65,"nat":6.36,"out":0.82},{"ano":2020,"diag":0,"pas":60.94,"tmp":21.43,"oag":10.32,"nat":6.37,"out":0.94},{"ano":2025,"diag":1,"pas":55.7,"tmp":22.79,"oag":14.48,"nat":6.01,"out":1.03}]}},"fluxos":{"dominio":[{"t0":1985,"t1":1990,"diag":0,"nat_pas":16.427,"pas_tmp":1.45},{"t0":1990,"t1":1995,"diag":0,"nat_pas":16.854,"pas_tmp":1.639},{"t0":1995,"t1":2000,"diag":0,"nat_pas":15.647,"pas_tmp":1.81},{"t0":2000,"t1":2005,"diag":0,"nat_pas":16.926,"pas_tmp":3.504},{"t0":2005,"t1":2010,"diag":0,"nat_pas":10.058,"pas_tmp":2.826},{"t0":2010,"t1":2015,"diag":0,"nat_pas":8.698,"pas_tmp":4.975},{"t0":2015,"t1":2020,"diag":0,"nat_pas":9.017,"pas_tmp":3.916},{"t0":2020,"t1":2025,"diag":1,"nat_pas":10.039,"pas_tmp":2.086}],"amazonia":[{"t0":1985,"t1":1990,"diag":0,"nat_pas":5.036,"pas_tmp":0.023},{"t0":1990,"t1":1995,"diag":0,"nat_pas":7.942,"pas_tmp":0.068},{"t0":1995,"t1":2000,"diag":0,"nat_pas":8.955,"pas_tmp":0.139},{"t0":2000,"t1":2005,"diag":0,"nat_pas":10.583,"pas_tmp":0.663},{"t0":2005,"t1":2010,"diag":0,"nat_pas":5.879,"pas_tmp":0.798},{"t0":2010,"t1":2015,"diag":0,"nat_pas":4.277,"pas_tmp":1.884},{"t0":2015,"t1":2020,"diag":0,"nat_pas":5.142,"pas_tmp":1.527},{"t0":2020,"t1":2025,"diag":1,"nat_pas":5.078,"pas_tmp":1.003}],"cerrado":[{"t0":1985,"t1":1990,"diag":0,"nat_pas":11.392,"pas_tmp":1.427},{"t0":1990,"t1":1995,"diag":0,"nat_pas":8.912,"pas_tmp":1.57},{"t0":1995,"t1":2000,"diag":0,"nat_pas":6.691,"pas_tmp":1.671},{"t0":2000,"t1":2005,"diag":0,"nat_pas":6.343,"pas_tmp":2.841},{"t0":2005,"t1":2010,"diag":0,"nat_pas":4.179,"pas_tmp":2.028},{"t0":2010,"t1":2015,"diag":0,"nat_pas":4.42,"pas_tmp":3.091},{"t0":2015,"t1":2020,"diag":0,"nat_pas":3.875,"pas_tmp":2.39},{"t0":2020,"t1":2025,"diag":1,"nat_pas":4.96,"pas_tmp":1.083}]},"origem_pas_tmp":[{"t0":1985,"t1":1990,"diag":0,"total":1.45,"inicial":1.45,"primeira":0.0,"reentrada":0.0,"incerto_ha":0.0},{"t0":1990,"t1":1995,"diag":0,"total":1.639,"inicial":1.154,"primeira":0.474,"reentrada":0.011,"incerto_ha":4.3},{"t0":1995,"t1":2000,"diag":0,"total":1.81,"inicial":1.035,"primeira":0.689,"reentrada":0.085,"incerto_ha":12.0},{"t0":2000,"t1":2005,"diag":0,"total":3.504,"inicial":1.709,"primeira":1.553,"reentrada":0.243,"incerto_ha":38.0},{"t0":2005,"t1":2010,"diag":0,"total":2.826,"inicial":1.164,"primeira":1.379,"reentrada":0.283,"incerto_ha":34.1},{"t0":2010,"t1":2015,"diag":0,"total":4.975,"inicial":1.709,"primeira":2.757,"reentrada":0.509,"incerto_ha":42.3},{"t0":2015,"t1":2020,"diag":0,"total":3.916,"inicial":1.217,"primeira":2.183,"reentrada":0.516,"incerto_ha":28.9},{"t0":2020,"t1":2025,"diag":1,"total":2.086,"inicial":0.42,"primeira":1.125,"reentrada":0.541,"incerto_ha":23.3}]};
+/* ---------- idioma: estado, textos curtos e formatação ---------- */
+let LANG=location.hash==='#en'?'en':'pt';
+const L=(pt,en)=>LANG==='en'?en:pt;
+const fmt=(x,d=1)=>x.toLocaleString(LANG==='en'?'en-US':'pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});
+const f1=x=>fmt(x,1),fi=x=>fmt(Math.round(x),0);
+const C={pas:'var(--pas)',tmp:'var(--tmp)',nat:'var(--nat)',oag:'var(--oag)',out:'var(--out)'};
+const NOME=()=>({pas:L('Pastagem','Pasture'),tmp:L('Lavoura temporária','Temporary crops'),oag:L('Outros agrícolas','Other agriculture'),nat:L('Vegetação nativa','Native vegetation'),out:L('Demais','Other')});
+const REC=()=>[['dominio',L('Domínio','Domain')],['amazonia',L('Amazônia','Amazon')],['cerrado','Cerrado']];
+const iv=(t0,t1)=>`${t0}–${String(t1).slice(2)}`;
+function seg(el,get,set,opts){const draw=()=>{el.innerHTML=opts().map(([k,l])=>`<button aria-pressed="${k===get()}" data-k="${k}">${l}</button>`).join('')};
+ el.onclick=e=>{const b=e.target.closest('button');if(!b)return;set(b.dataset.k);draw()};return draw}
+
+/* ---------- 1 — grade de 100 ha (maiores restos fecham 100 quadrados) ---------- */
+let rec='dominio',ai=7;const W=document.getElementById('waffle');W.innerHTML='<i></i>'.repeat(100);
+function cem(a){const ks=['pas','tmp','oag','nat','out'];const fl=ks.map(k=>Math.floor(a[k]));let r=100-fl.reduce((s,x)=>s+x,0);
+ ks.map((k,i)=>[a[k]-fl[i],i]).sort((x,y)=>y[0]-x[0]).slice(0,r).forEach(([,i])=>fl[i]++);return ks.map((k,i)=>[k,fl[i]])}
+function drawW(){const g=D.coorte[rec],a=g.anos[ai],N=NOME();let n=0;const cells=W.children;
+ for(const [k,q] of cem(a))for(let j=0;j<q;j++)cells[n++].style.background=C[k];
+ W.setAttribute('aria-label',L('Composição de 100 hectares da pastagem de 1985','Composition of 100 hectares of 1985 pasture'));
+ document.getElementById('ano-l').textContent=a.ano+(a.diag?'*':'');
+ document.getElementById('readout').innerHTML=['pas','tmp','oag','nat'].map(k=>`<div><b class="k">${f1(a[k])}</b><i class="sw" style="background:${C[k]}"></i>${N[k]}</div>`).join('');
+ document.getElementById('w-nota').textContent=L(`Base: ${f1(g.total_ha/1e6)} milhões de ha de pastagem em 1985 neste recorte. Números em hectares por 100 ha da coorte.`,`Base: ${f1(g.total_ha/1e6)} million ha of pasture in 1985 in this selection. Figures are hectares per 100 ha of the cohort.`)+(a.diag?L(' *2025 é atualização diagnóstica.',' *2025 is a diagnostic update.'):'')}
+const segRec=seg(document.getElementById('c-rec'),()=>rec,k=>{rec=k;drawW()},REC);
+document.getElementById('ano').oninput=e=>{ai=+e.target.value;drawW()};
+const a20=D.coorte.dominio.anos[7];document.querySelectorAll('.h-pas').forEach(e=>e.textContent=Math.round(a20.pas));document.querySelectorAll('.h-tmp').forEach(e=>e.textContent=Math.round(a20.tmp));
+
+/* ---------- 2 — fluxos pareados por quinquênio ---------- */
+let flx='dominio';
+function pares(el,rows,max,ratio=true){el.innerHTML=rows.map(r=>`<div class="row${r.diag?' diag':''}"><span class="lab">${iv(r.t0,r.t1)}</span><div class="bar" style="width:${r.nat_pas/max*100}%;background:var(--nat)"></div><span class="v">${f1(r.nat_pas)}</span><span></span><div class="bar" style="width:${r.pas_tmp/max*100}%;background:var(--tmp)"></div><span class="v">${f1(r.pas_tmp)}</span><span class="ratio">${ratio&&r.pas_tmp>0?L('nativa→pastagem = ','native→pasture = ')+f1(r.nat_pas/r.pas_tmp)+L('× pastagem→lavoura','× pasture→crops'):''}</span></div>`).join('')}
+const mx=k=>Math.max(...D.fluxos[k].flatMap(r=>[r.nat_pas,r.pas_tmp]));
+const drawF=()=>pares(document.getElementById('flx'),D.fluxos[flx],mx(flx));
+const segFlx=seg(document.getElementById('c-flx'),()=>flx,k=>{flx=k;drawF()},REC);
+
+/* ---------- 3a — trajetórias: reais (trajetorias.json) ou esquemáticas ---------- */
+const TT=()=>[L('Pastagem desde 1985 que vira lavoura','Pasture since 1985 that becomes cropland'),
+ L('Nativa → pastagem → lavoura (primeira entrada observada)','Native → pasture → crops (first observed entry)'),
+ L('Pastagem → lavoura → pastagem → lavoura (reentrada)','Pasture → crops → pasture → crops (re-entry)'),
+ L('Pastagem nas duas pontas, lavoura no meio','Pasture at both ends, crops in between')];
+const ESQ=[[['pas',1985],['tmp',2008]],[['nat',1985],['pas',1997],['tmp',2012]],[['pas',1985],['tmp',2001],['pas',2007],['tmp',2016]],[['pas',1985],['tmp',1993],['pas',2005]]];
+const GK={1:'nat',2:'pas',3:'tmp',4:'oag',5:'out',6:'out'};/* grupos internos de config/constants.js */
+let TR=null;/* quando existir: [{tipo,cell_id,lon,lat,serie:[41 grupos]}] */
+function drawT(){const N=NOME(),tt=TT();let rows;
+ if(TR)rows=TR.map(t=>({t:tt[t.tipo-1],w:`${L('Célula','Cell')} ${t.cell_id} · ${fmt(t.lat,4)}, ${fmt(t.lon,4)}`,s:t.serie.map(g=>GK[g]||'out')}));
+ else rows=ESQ.map((s,i)=>{const a=[];for(let y=1985;y<=2025;y++)a.push(s.filter(x=>x[1]<=y).pop()[0]);return{t:tt[i],w:'',s:a}});
+ document.getElementById('traj').innerHTML=rows.map(r=>`<div class="tr"><span class="t">${r.t}</span><div class="strip">${r.s.map((c,j)=>`<span style="background:${C[c]}" title="${1985+j}: ${N[c]}"></span>`).join('')}</div>${r.w?`<span class="w">${r.w}</span>`:''}</div>`).join('');
+ document.getElementById('traj-nota').textContent=TR?L('Pixels reais de cerca de 30 m da MapBiomas Coleção 11, um por tipo, sorteados ao acaso dentro do domínio. O tipo é definido pela sequência 1985–2020, com fases de pelo menos 2 anos; 2021–2025 aparece mais claro, como extensão diagnóstica. As cores são classes observadas, sem supor que cada mudança seja uma decisão de manejo.','Real ~30 m pixels from MapBiomas Collection 11, one per type, drawn at random within the domain. Type is defined by the 1985–2020 sequence, with phases of at least 2 years; 2021–2025 is shown lighter as a diagnostic extension. Colours are observed classes, without assuming each change is a management decision.')
+  :L('Ilustração esquemática, não são pixels reais. Na versão final entram pixels reais sorteados ao acaso. As cores são classes observadas, sem supor que cada mudança seja uma decisão de manejo.','Schematic illustration, not real pixels. The final version will use real pixels drawn at random. Colours are observed classes, without assuming each change is a management decision.')}
+fetch('trajetorias.json').then(r=>r.ok?r.json():null).then(j=>{if(j&&j.length===4){TR=j;drawT()}}).catch(()=>{});
+
+/* ---------- 3b — origem do fluxo pastagem→lavoura ---------- */
+const om=Math.max(...D.origem_pas_tmp.map(r=>r.total));
+function drawO(){document.getElementById('orig').innerHTML=D.origem_pas_tmp.map(r=>`<div class="row${r.diag?' diag':''}"><span class="lab">${iv(r.t0,r.t1)}</span><div class="stk" style="width:${r.total/om*100}%">${[['inicial','var(--pas)'],['primeira','var(--oag)'],['reentrada','var(--acc)']].map(([k,c])=>`<span style="width:${r[k]/r.total*100}%;background:${c}" title="${f1(r[k])} Mha"></span>`).join('')}</div><span class="v">${f1(r.total)}</span></div>`).join('');
+ const S=D.origem_pas_tmp.filter(r=>!r.diag).reduce((s,r)=>({t:s.t+r.total,i:s.i+r.inicial,p:s.p+r.primeira,e:s.e+r.reentrada}),{t:0,i:0,p:0,e:0});
+ document.getElementById('orig-nota').textContent=L(`Milhões de ha por quinquênio. Somando 1985–2020, ${f1(S.i/S.t*100)}% do fluxo veio de pastagem presente em 1985, ${f1(S.p/S.t*100)}% de primeira entrada observada e ${f1(S.e/S.t*100)}% de reentrada. “Primeira entrada observada” não equivale à primeira implantação histórica: a série começa em 1985. As somas por intervalo não são áreas únicas.`,
+  `Million ha per five-year interval. Summed over 1985–2020, ${f1(S.i/S.t*100)}% of the flow came from pasture present in 1985, ${f1(S.p/S.t*100)}% from first observed entry and ${f1(S.e/S.t*100)}% from re-entry. “First observed entry” is not the first historical establishment: the series starts in 1985. Interval sums are not unique areas.`)}
+
+/* ---------- 4 — painéis por bioma na mesma escala ---------- */
+const m4=Math.max(mx('amazonia'),mx('cerrado'));
+const drawSM=()=>{pares(document.getElementById('sm-am'),D.fluxos.amazonia,m4,false);pares(document.getElementById('sm-ce'),D.fluxos.cerrado,m4,false)};
+
+/* ---------- 4b — mapa de hexágonos (geo.json + valores.json ao lado da página) ---------- */
+const cv=document.getElementById('mapc'),tip=document.getElementById('tip'),mst=document.getElementById('mst');
+const dec=(s,T)=>{const b=atob(s),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return new T(u.buffer)};
+let G=null,V=null,cam='pred',ii=6,PR=null,erroMapa=false;
+const CAM=()=>[['pred',L('Qual predomina','Which dominates')],['r',L('Nativa→pastagem','Native→pasture')],['c',L('Pastagem→lavoura','Pasture→crops')]];
+const LIM=[100,400,1000,2000,4000];/* ha por célula: 0,5%, 2%, 5%, 10%, 20% de 20.000 ha */
+/* o canvas não entende light-dark(): resolve cada variável para rgb num elemento oculto */
+const probe=document.createElement('i');probe.style.display='none';document.body.appendChild(probe);
+const css=n=>{probe.style.color=`var(${n})`;return getComputedStyle(probe).color};
+const rgb=n=>(css(n).match(/[\d.]+/g)||[0,0,0]).slice(0,3).map(Number);
+function cls(v){let k=0;while(k<LIM.length&&v>=LIM[k])k++;return k}
+const AL=[0,.22,.4,.58,.78,1];const seq=(c,k)=>k===0?null:`rgba(${c.join(',')},${AL[k]})`;
+let PAL={};const pal=()=>{PAL={nat:rgb('--nat'),tmp:rgb('--tmp'),oag:rgb('--oag'),base:css('--line'),ink:css('--ink')}};
+function corDe(r,c){if(cam==='r')return seq(PAL.nat,cls(r));if(cam==='c')return seq(PAL.tmp,cls(c));
+ const s=r+c;if(s<LIM[0])return null;const d=(c-r)/s;const k=cls(s);const base=d>0.2?PAL.tmp:d<-0.2?PAL.nat:PAL.oag;return seq(base,Math.max(2,k))}
+function legM(){const el=document.getElementById('leg-m');const lab=LANG==='en'?['0.5','2','5','10','20%']:['0,5','2','5','10','20%'];
+ if(cam==='pred'){el.innerHTML=`<div class="leg" style="margin:0;flex-direction:column;gap:4px"><span><i class="sw" style="background:var(--nat)"></i>${L('Predomina nativa→pastagem','Native→pasture dominates')}</span><span><i class="sw" style="background:var(--oag)"></i>${L('Os dois em proporção parecida','Both in similar proportion')}</span><span><i class="sw" style="background:var(--tmp)"></i>${L('Predomina pastagem→lavoura','Pasture→crops dominates')}</span></div><div class="mut" style="font-size:12px;margin-top:6px">${L('Mais forte = mais área envolvida nos dois fluxos somados. Sem cor = menos de 0,5% da célula.','Stronger = more area in the two flows combined. No colour = less than 0.5% of the cell.')}</div>`;return}
+ pal();const c=PAL[cam==='r'?'nat':'tmp'];el.innerHTML=`<div class="ramp">${[1,2,3,4,5].map(k=>`<span style="background:${seq(c,k)}"></span>`).join('')}</div><div class="rlab">${lab.map(x=>`<span>${x}</span>`).join('')}</div><div class="mut" style="font-size:12px">${L('Área do fluxo no quinquênio, em % da célula','Flow area in the interval, as % of the cell')}</div>`}
+function proj(){const W=cv.clientWidth,H=cv.clientHeight;const k0=Math.cos(-10*Math.PI/180);
+ const x0=-74.2,x1=-41.0,y0=-25.0,y1=5.6;const s=Math.min(W/((x1-x0)*k0),H/(y1-y0));const ox=(W-(x1-x0)*k0*s)/2,oy=(H-(y1-y0)*s)/2;
+ return{f:(lo,la)=>[ox+(lo-x0)*k0*s,oy+(y1-la)*s],inv:(px,py)=>[(px-ox)/(k0*s)+x0,y1-(py-oy)/s]}}
+function textoMapa(){cv.setAttribute('aria-label',L('Mapa de células hexagonais de cerca de 20.000 ha com os fluxos do quinquênio escolhido','Map of ~20,000 ha hexagonal cells showing flows in the chosen interval'));
+ if(mst.isConnected)mst.textContent=erroMapa?L('Não foi possível carregar os dados do mapa.','Could not load the map data.'):L('Carregando o mapa…','Loading map…')}
+function drawMap(){if(!G||!V)return;const W=cv.clientWidth,H=cv.clientHeight,dpr=window.devicePixelRatio||1;cv.width=W*dpr;cv.height=H*dpr;
+ const x=cv.getContext('2d');x.setTransform(dpr,0,0,dpr,0,0);x.clearRect(0,0,W,H);PR=proj();pal();const P=PR.f,e=G.escala,r=V.r[ii],c=V.c[ii];
+ for(let i=0;i<G.n;i++){const lo=G.cx[i]/e,la=G.cy[i]/e,col=corDe(r[i],c[i]);
+  x.beginPath();for(let j=0;j<6;j++){const [px,py]=P(lo+G.off[i*12+j*2]/e,la+G.off[i*12+j*2+1]/e);j?x.lineTo(px,py):x.moveTo(px,py)}x.closePath();
+  x.fillStyle=PAL.base;x.fill();if(col){x.fillStyle=col;x.fill()}}
+ x.strokeStyle=PAL.ink;x.lineWidth=1.2;x.beginPath();for(const [a,b,c2,d] of G.divisa){const p=P(a,b),q=P(c2,d);x.moveTo(p[0],p[1]);x.lineTo(q[0],q[1])}x.stroke();
+ const [t0,t1,dg]=V.intervalos[ii];document.getElementById('int-l').textContent=iv(t0,t1)+(dg?'*':'');
+ let nr=0,nc=0;for(let i=0;i<G.n;i++){if(r[i]>=LIM[0])nr++;if(c[i]>=LIM[0])nc++}
+ document.getElementById('m-resumo').textContent=L(`Neste quinquênio: ${fi(nr)} células com nativa→pastagem e ${fi(nc)} com pastagem→lavoura acima de 0,5% da área (100 ha).`,`In this interval: ${fi(nr)} cells with native→pasture and ${fi(nc)} with pasture→crops above 0.5% of their area (100 ha).`)+(dg?L(' *2020–2025 é atualização diagnóstica.',' *2020–2025 is a diagnostic update.'):'')}
+/* célula sob o cursor: baldes de 0,5 grau por centroide */
+let B=null;function baldes(){B=new Map();for(let i=0;i<G.n;i++){const k=Math.floor(G.cx[i]/500)+','+Math.floor(G.cy[i]/500);if(!B.has(k))B.set(k,[]);B.get(k).push(i)}}
+function achar(px,py){const [lo,la]=PR.inv(px,py);const gx=Math.floor(lo*2),gy=Math.floor(la*2);let best=-1,bd=0.012;
+ for(let a=-1;a<=1;a++)for(let b=-1;b<=1;b++)for(const i of (B.get((gx+a)+','+(gy+b))||[])){const dx=G.cx[i]/1000-lo,dy=G.cy[i]/1000-la,d=dx*dx+dy*dy;if(d<bd){bd=d;best=i}}return best}
+function hover(ev){if(!G)return;const R=cv.getBoundingClientRect(),px=ev.clientX-R.left,py=ev.clientY-R.top;const i=achar(px,py);if(i<0){tip.style.display='none';return}
+ tip.innerHTML='';[`${L('Célula','Cell')} ${G.id[i]} · ${G.bioma[i]==='A'?L('Amazônia','Amazon'):'Cerrado'}`,`${L('Nativa→pastagem','Native→pasture')}: ${fi(V.r[ii][i])} ha`,`${L('Pastagem→lavoura','Pasture→crops')}: ${fi(V.c[ii][i])} ha`]
+ .forEach((s,k)=>{const d=document.createElement('div');d.textContent=s;if(!k)d.style.fontWeight='600';tip.appendChild(d)});tip.style.display='block';
+ const tw=tip.offsetWidth,th=tip.offsetHeight;tip.style.left=Math.min(Math.max(px+12,0),cv.clientWidth-tw)+'px';tip.style.top=(py>th+16?py-th-10:py+14)+'px'}
+cv.addEventListener('pointermove',hover);cv.addEventListener('pointerdown',hover);cv.addEventListener('pointerleave',()=>tip.style.display='none');
+const segCam=seg(document.getElementById('c-cam'),()=>cam,k=>{cam=k;legM();drawMap()},CAM);
+document.getElementById('int').oninput=e=>{ii=+e.target.value;drawMap()};
+const roM=new ResizeObserver(()=>drawMap());roM.observe(cv);
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>{legM();drawMap()});
+new MutationObserver(()=>{legM();drawMap()}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+Promise.all([fetch('geo.json').then(r=>r.json()),fetch('valores.json').then(r=>r.json())]).then(([g,v])=>{
+ G={n:g.n,escala:g.escala,id:dec(g.cell_id,Int32Array),cx:dec(g.cx,Int32Array),cy:dec(g.cy,Int32Array),off:dec(g.off,Int8Array),bioma:g.bioma,divisa:g.divisa};
+ V={intervalos:v.intervalos,r:v.r.map(s=>dec(s,Uint16Array)),c:v.c.map(s=>dec(s,Uint16Array))};baldes();mst.remove();drawMap()
+}).catch(()=>{erroMapa=true;textoMapa()});
+
+/* ---------- 5 — proveniência ---------- */
+function drawFontes(){document.getElementById('fontes').innerHTML=
+ L(`<p>Repositório pasture-crop-dynamic, commit ${D.commit}. Domínio canônico de 24.889 células hexagonais de cerca de 20.000 ha, MapBiomas Coleção 11. Intervalos principais 1985–2020; 2020–2025 é atualização diagnóstica.</p>`,`<p>pasture-crop-dynamic repository, commit ${D.commit}. Canonical domain of 24,889 hexagonal cells of about 20,000 ha, MapBiomas Collection 11. Main intervals 1985–2020; 2020–2025 is a diagnostic update.</p>`)
+ +'<ul>'+Object.values(D.fontes).map(x=>`<li><code>${x.arquivo}</code><br>sha256 ${x.sha256.slice(0,16)}…</li>`).join('')+'</ul>'
+ +L(`<p>Coorte de 1985: composição em cada ano de referência, não persistência contínua. Fluxos: transições entre extremos de cada quinquênio, somadas por intervalo. Amazônia e Cerrado: atribuição primária da célula.</p><p>Mapa: grade <code>canonical_spatial_grid_input_v1.geojson</code> da Fase 1 (24.889 hexágonos; sha256 c3ce310bc474a05f…, o mesmo registrado na validação da Fase 1) e tabelas GIS da Fase 3B (canonical-gis-interval-tables-v1), reduzidas e conferidas contra o manifesto. sha256 da tabela reduzida 25069ae70bd310a6…</p>`,
+  `<p>1985 cohort: composition in each reference year, not continuous persistence. Flows: transitions between the endpoints of each five-year interval, summed per interval. Amazon and Cerrado: primary cell assignment.</p><p>Map: Phase 1 grid <code>canonical_spatial_grid_input_v1.geojson</code> (24,889 hexagons; sha256 c3ce310bc474a05f…, as recorded in the Phase 1 validation) and Phase 3B GIS tables (canonical-gis-interval-tables-v1), reduced and checked against their manifest. Reduced table sha256 25069ae70bd310a6…</p>`)}
+
+/* ---------- troca de idioma: redesenha tudo que tem texto gerado ---------- */
+function aplicaLang(){const R=document.documentElement;R.dataset.lang=LANG;R.lang=LANG==='en'?'en':'pt-BR';
+ document.querySelectorAll('#c-lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===LANG));
+ segRec();segFlx();segCam();drawW();drawF();drawT();drawO();drawSM();legM();textoMapa();drawMap();drawFontes()}
+document.getElementById('c-lang').onclick=e=>{const b=e.target.closest('button');if(!b)return;LANG=b.dataset.l;
+ try{history.replaceState(null,'',LANG==='en'?'#en':location.pathname+location.search)}catch(_){location.hash=LANG==='en'?'en':''}aplicaLang()};
+addEventListener('hashchange',()=>{const n=location.hash==='#en'?'en':'pt';if(n!==LANG){LANG=n;aplicaLang()}});
+aplicaLang();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+{
+ "gerado_em": "2026-12-08T12:20:05.132549+00:00",
+ "script": "reduzir_tabelas_gis_para_mapa_v1.py",
+ "pandas": "2.2.3",
+ "python": "3.13.18",
+ "linhas_total": 199112,
+ "colunas": [
+  "cell_id",
+  "t0",
+  "t1",
+  "diagnostic_interval",
+  "primary_biome",
+  "consolidation_ha",
+  "replenishment_ha",
+  "nat_tmp_endpoint_ha",
+  "stock0_pas",
+  "stock0_nat"
+ ],
+ "sha256_saida": "25069ae70bd310a6625a432eed84c418d364e80e13ec40c57911a7e3be71a0ba",
+ "fontes": [
+  {
+   "intervalo": "1985_1990",
+   "arquivo": "/content/drive/MyDrive/Trabalho/Contabilidade/spatial/phase3/gis_tables_v1/canonical_gis_metrics_classes_1985_1990_v1.csv",
+   "sha256": "a117bd01012ea6d5c6296634606c8b6efd2b1e244c8319d55c5120d5a48c22d1",
+   "linhas": 24889,
+   "consolidation_ha": 1450003.979,
+   "replenishment_ha": 16427491.785,
+   "ok": true
+  },
+  {
+   "intervalo": "1990_1995",
+   "arquivo": "/content/drive/MyDrive/Trabalho/Contabilidade/spatial/phase3/gis_tables_v1/canonical_gis_metrics_classes_1990_1995_v1.csv",
+   "sha256": "94c458fdde49e0d63836716fe4e780a4ee4c10e9ff2937938efc7a4967bad7cb",
+   "linhas": 24889,
+   "consolidation_ha": 1638736.606,
+   "replenishment_ha": 16853719.739,
+   "ok": true
+  },
+  {
+   "intervalo": "1995_2000",
+   "arquivo": "/content/drive/MyDrive/Trabalho/Contabilidade/spatial/phase3/gis_tables_v1/canonical_gis_metrics_classes_1995_2000_v1.csv",
+   "sha256": "206a94d5bbf25c758dbd213993209cdcf4a32258354fe51f00574dca64168fc3",
+   "linhas": 24889,
+   "consolidation_ha": 1809550.135,
+   "replenishment_ha": 15646525.355,
+   "ok": true
+  },
+  {
+   "intervalo": "2000_2005",
+   "arquivo": "/content/drive/MyDrive/Trabalho/Contabilidade/spatial/phase3/gis_tables_v1/canonical_gis_metrics_classes_2000_2005_v1.csv",
+   "sha256": "567184977e98a35a1dd3ec7eb8babdf3724ae1dc8f97d0a038a43b0af41dc275",
+   "linhas": 24889,
+   "consolidation_ha": 3504280.627,
+   "replenishment_ha": 16925807.055,
+   "ok": true
+  },
+  {
+   "intervalo": "2005_2010",
+   "arquivo": "/content/drive/MyDrive/Trabalho/Contabilidade/spatial/phase3/gis_tables_v1/canonical_gis_metrics_classes_2005_2010_v1.csv",
+   "sha256": "da715dddb7514a671fb6161490d1c52010db660a374e508fdd642a38b3611f87",
+   "linhas": 24889,
+   "consolidation_ha": 2825891.974,
+   "replenishment_ha": 10058052.562,
+   "ok": true
+  },
+  {
+   "intervalo": "2010_2015",
+   "arquivo": "/content/drive/MyDrive/Trabalho/Contabilidade/spatial/phase3/gis_tables_v1/canonical_gis_metrics_classes_2010_2015_v1.csv",
+   "sha256": "7665a4b6f0f8231712340f8538ec710e0669fd81f30a546bd5b54d5d27232b3d",
+   "linhas": 24889,
+   "consolidation_ha": 4974529.591,
+   "replenishment_ha": 8697568.466,
+   "ok": true
+  },
+  {
+   "intervalo": "2015_2020",
+   "arquivo": "/content/drive/MyDrive/Trabalho/Contabilidade/spatial/phase3/gis_tables_v1/canonical_gis_metrics_classes_2015_2020_v1.csv",
+   "sha256": "255464f72f5145ef09c6d1dc22c38089e0c562a6f17e67e807559471a8fced96",
+   "linhas": 24889,
+   "consolidation_ha": 3916475.186,
+   "replenishment_ha": 9016705.14,
+   "ok": true
+  },
+  {
+   "intervalo": "2020_2025",
+   "arquivo": "/content/drive/MyDrive/Trabalho/Contabilidade/spatial/phase3/gis_tables_v1/canonical_gis_metrics_classes_2020_2025_v1.csv",
+   "sha256": "104b05e0aac41de7c701ec1912f27ea02cf02e4b77c1083db94067b368e88852",
+   "linhas": 24889,
+   "consolidation_ha": 2086326.75,
+   "replenishment_ha": 10038550.154,
+   "ok": true
+  }
+ ]
+}
