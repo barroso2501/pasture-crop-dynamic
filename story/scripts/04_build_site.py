@@ -2,7 +2,7 @@
 # 04_build_site.py — monta a página narrativa em story/site/
 #
 # O que faz:
-#   1. injeta story/data/story_data.json no modelo story/template/index.template.html
+#   1. injeta story/data/story_data.json (e diag_2020_2025.json, de 03b) no modelo story/template/index.template.html
 #      e grava story/site/index.html;
 #   2. (opcional) lê o CSV do GEE com trajetórias candidatas
 #      (gee/21a_sample_example_trajectories_v1.js), confere cada sequência contra
@@ -83,6 +83,11 @@ def main():
     a = ap.parse_args()
 
     dados = json.loads((STORY / "data/story_data.json").read_text(encoding="utf-8"))
+    diag = STORY / "data/diag_2020_2025.json"  # saída de 03b; sem ele a seção 2020–2025 fica vazia
+    if diag.exists():
+        dados["diag"] = json.loads(diag.read_text(encoding="utf-8"))
+    else:
+        print("  aviso: data/diag_2020_2025.json não existe; rode 03b_compare_2020_2025.py")
     modelo = (STORY / "template/index.template.html").read_text(encoding="utf-8")
     if "__DATA__" not in modelo:
         sys.exit("ERRO: o modelo não tem o marcador __DATA__.")

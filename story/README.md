@@ -6,6 +6,7 @@ A bilingual (Portuguese/English) narrative web page built **only from accepted o
 2. **Two simultaneous flows**: native → pasture vs pasture → temporary crops in every five-year interval.
 3. **Which pastures crops take over**: pasture present in 1985, first observed entry and re-entry (matrix v4.4 decomposition), plus four example annual trajectories.
 4. **Where**: a hexagon map of the 24,889 canonical cells, plus Amazon/Cerrado panels.
+   - **2020–2025 section**: what holds, changes and grows in the diagnostic interval versus 2015–2020. Its cell counts (≥ 100 ha) and cell-level rank correlations are new calculations from the reduced table (03b), not accepted repository outputs.
 5. **Back to the opening question**.
 
 The page computes nothing new. All figures are read from accepted tables, and the page footer lists each source file and its SHA-256.
@@ -23,10 +24,12 @@ story/
 │   ├── 01_extract_story_data.py      repo outputs -> data/story_data.json
 │   ├── 02_reduce_gis_tables_colab.py Colab: 8 Phase 3B GIS tables -> data/mapa_celulas_intervalos_v1.csv.gz
 │   ├── 03_prepare_map_data.py        grid + reduced table -> site/geo.json, site/valores.json
+│   ├── 03b_compare_2020_2025.py      2020–25 vs 2015–20 comparison -> data/diag_2020_2025.json
 │   └── 04_build_site.py              template + data -> site/index.html (+ optional trajetorias.json)
 ├── gee/21a_sample_example_trajectories_v1.js   random example pixels per trajectory type
 ├── data/
 │   ├── story_data.json                          output of 01
+│   ├── diag_2020_2025.json                      output of 03b
 │   ├── mapa_celulas_intervalos_v1.csv.gz        output of 02 (199,112 rows = 24,889 cells x 8 intervals)
 │   └── mapa_celulas_intervalos_v1_conferencia.json   provenance record of 02
 └── site/                     deployable static page (index.html, geo.json, valores.json)
@@ -51,6 +54,7 @@ From the repository root:
 pip install -r story/requirements.txt
 python3 -I story/scripts/01_extract_story_data.py . story/data/story_data.json
 python3 -I story/scripts/03_prepare_map_data.py <path>/canonical_spatial_grid_input_v1.geojson story/data/mapa_celulas_intervalos_v1.csv.gz story/site
+python3 -I story/scripts/03b_compare_2020_2025.py
 python3 -I story/scripts/04_build_site.py [--trajectories <trajetorias_exemplo_v1.csv>]
 ```
 

@@ -1,0 +1,76 @@
+{
+ "fluxos": {
+  "dominio": {
+   "a": {
+    "nat_pas": 9.017,
+    "pas_tmp": 3.916
+   },
+   "b": {
+    "nat_pas": 10.039,
+    "pas_tmp": 2.086
+   }
+  },
+  "amazonia": {
+   "a": {
+    "nat_pas": 5.142,
+    "pas_tmp": 1.527
+   },
+   "b": {
+    "nat_pas": 5.078,
+    "pas_tmp": 1.003
+   }
+  },
+  "cerrado": {
+   "a": {
+    "nat_pas": 3.875,
+    "pas_tmp": 2.39
+   },
+   "b": {
+    "nat_pas": 4.96,
+    "pas_tmp": 1.083
+   }
+  }
+ },
+ "nat_pas_2005": 10.058,
+ "origem": {
+  "a": {
+   "inicial": 31.1,
+   "primeira": 55.7,
+   "reentrada": 13.2
+  },
+  "b": {
+   "inicial": 20.1,
+   "primeira": 53.9,
+   "reentrada": 25.9
+  }
+ },
+ "celulas_novo": {
+  "a": {
+   "nat_pas": 13452,
+   "pas_tmp": 6198
+  },
+  "b": {
+   "nat_pas": 14366,
+   "pas_tmp": 3824
+  },
+  "limiar_ha": 100
+ },
+ "spearman_novo": {
+  "nat_pas": 0.88,
+  "pas_tmp": 0.87
+ },
+ "coorte": {
+  "pas": {
+   "a": 63.13,
+   "b": 58.22
+  },
+  "tmp": {
+   "a": 19.94,
+   "b": 21.42
+  },
+  "oag": {
+   "a": 9.22,
+   "b": 12.95
+  }
+ }
+}
